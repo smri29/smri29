@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="230" viewBox="0 0 640 230" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">DevKitCircle — tools for developers</title>
+  <desc id="desc">Everyday utilities, in your browser. Conceptual project illustration.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B1220"/><stop offset="1" stop-color="#17283E"/></linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#A8C0DA" opacity=".09"/></pattern>
+    <clipPath id="frame"><rect width="640" height="230" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="640" height="230" fill="url(#bg)"/>
+    <rect width="640" height="230" fill="url(#dots)"/>
+    <path d="M1 20V210" stroke="#C4B5FD" stroke-width="3"/>
+    <g font-family="Consolas, 'DejaVu Sans Mono', monospace" fill="#C4B5FD">
+      <text x="30" y="42" font-size="14" letter-spacing="1.4">04 / TOOLS FOR DEVELOPERS</text>
+    </g>
+    <text x="28" y="112" fill="#F1F5F9" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="42" font-weight="700" letter-spacing="-1">DevKitCircle</text>
+    <text x="30" y="153" fill="#BBD0E6" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="20">Everyday utilities, in your browser</text>
+    <path d="M30 200H72" stroke="#C4B5FD" stroke-width="2"/>
+    <g color="#C4B5FD" transform="translate(440 106) scale(.62)">
+      <g stroke="currentColor" stroke-width="2" fill="none">
+        <rect x="39" y="18" width="244" height="124" rx="12"/>
+        <path d="M39 43H283" opacity=".4"/>
+        <circle cx="54" cy="31" r="2"/><circle cx="66" cy="31" r="2"/><circle cx="78" cy="31" r="2"/>
+        <rect x="55" y="58" width="62" height="64" rx="7" opacity=".4"/>
+        <rect x="130" y="58" width="62" height="64" rx="7" opacity=".4"/>
+        <rect x="205" y="58" width="62" height="64" rx="7" opacity=".4"/>
+        <path d="M79 77L67 90L79 103M93 77L105 90L93 103M141 79L151 89L141 99M157 100H176M219 84H253M219 97H253M231 75L226 107M245 75L240 107"/>
+      </g>
+    </g>
+    <rect x=".5" y=".5" width="639" height="229" rx="13.5" stroke="#B5D8EF" stroke-opacity=".14"/>
+  </g>
+</svg>

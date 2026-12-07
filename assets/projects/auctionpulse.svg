@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">AuctionPulse — real-time software</title>
+  <desc id="desc">Keeping every bid in sync. Conceptual project illustration.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B1220"/><stop offset="1" stop-color="#17283E"/></linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#A8C0DA" opacity=".09"/></pattern>
+    <clipPath id="frame"><rect width="1200" height="210" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="210" fill="url(#bg)"/>
+    <rect width="1200" height="210" fill="url(#dots)"/>
+    <path d="M1 20V190" stroke="#93C5FD" stroke-width="3"/>
+    <g font-family="Consolas, 'DejaVu Sans Mono', monospace" fill="#93C5FD">
+      <text x="42" y="42" font-size="13" letter-spacing="1.4">06 / REAL-TIME SOFTWARE</text>
+    </g>
+    <text x="40" y="108" fill="#F1F5F9" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="46" font-weight="700" letter-spacing="-1">AuctionPulse</text>
+    <text x="42" y="147" fill="#BBD0E6" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="20">Keeping every bid in sync</text>
+    <path d="M42 180H84" stroke="#93C5FD" stroke-width="2"/>
+    <g color="#93C5FD" transform="translate(824 26)">
+      <g stroke="currentColor" stroke-width="2" fill="none">
+        <circle cx="164" cy="78" r="58" opacity=".15"/>
+        <circle cx="164" cy="78" r="42" opacity=".35"/>
+        <path d="M14 78H75L88 57L104 106L122 62L135 78H194L211 45L230 113L245 78H308"/>
+        <circle cx="164" cy="78" r="7" fill="#101D30"/>
+        <path d="M57 29H109M219 134H273M57 29V42M273 134V121" opacity=".4"/>
+        <circle cx="14" cy="78" r="4"/><circle cx="308" cy="78" r="4"/>
+      </g>
+    </g>
+    <rect x=".5" y=".5" width="1199" height="209" rx="13.5" stroke="#B5D8EF" stroke-opacity=".14"/>
+  </g>
+</svg>

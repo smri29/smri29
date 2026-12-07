@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="220" viewBox="0 0 640 220" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Let's build something useful.</title>
+  <desc id="desc">Have a project or research question? Get in touch with Shah Mohammad Rizvi.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B1220"/><stop offset="1" stop-color="#17283E"/></linearGradient></defs>
+  <rect x=".5" y=".5" width="639" height="219" rx="14" fill="url(#bg)" stroke="#31445C"/>
+  <g fill="#F1F5F9" font-family="Arial, sans-serif" font-size="35" font-weight="700" letter-spacing="-.7"><text x="30" y="61">Let's build</text><text x="30" y="103">something useful.</text></g>
+  <g fill="#BBD0E6" font-family="Arial, sans-serif" font-size="21"><text x="31" y="151">Have a project or research question?</text><text x="31" y="180">I'd love to hear it.</text></g>
+  <g stroke="#67E8F9" stroke-width="2" fill="none"><circle cx="552" cy="81" r="30"/><path d="M538 81H566M554 69L566 81L554 93"/></g>
+</svg>

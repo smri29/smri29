@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="230" viewBox="0 0 640 230" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">ShieldCircle — web security inspection</title>
+  <desc id="desc">Inspect. Understand. Strengthen.. Conceptual project illustration.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B1220"/><stop offset="1" stop-color="#17283E"/></linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#A8C0DA" opacity=".09"/></pattern>
+    <clipPath id="frame"><rect width="640" height="230" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="640" height="230" fill="url(#bg)"/>
+    <rect width="640" height="230" fill="url(#dots)"/>
+    <path d="M1 20V210" stroke="#FDA4AF" stroke-width="3"/>
+    <g font-family="Consolas, 'DejaVu Sans Mono', monospace" fill="#FDA4AF">
+      <text x="30" y="42" font-size="14" letter-spacing="1.4">05 / WEB SECURITY INSPECTION</text>
+    </g>
+    <text x="28" y="112" fill="#F1F5F9" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="42" font-weight="700" letter-spacing="-1">ShieldCircle</text>
+    <text x="30" y="153" fill="#BBD0E6" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="20">Inspect. Understand. Strengthen.</text>
+    <path d="M30 200H72" stroke="#FDA4AF" stroke-width="2"/>
+    <g color="#FDA4AF" transform="translate(440 106) scale(.62)">
+      <g stroke="currentColor" stroke-width="2" fill="none">
+        <rect x="29" y="18" width="205" height="124" rx="12"/>
+        <path d="M29 43H234M47 66H142M47 87H126M47 108H111" opacity=".5"/>
+        <circle cx="44" cy="31" r="2"/><circle cx="56" cy="31" r="2"/><circle cx="68" cy="31" r="2"/>
+        <path d="M234 57L276 73V102C276 121 260 136 234 149C208 136 192 121 192 102V73Z" fill="#101D30"/>
+        <path d="M216 102L229 115L252 87" stroke-width="3"/>
+        <path d="M154 62L158 66L166 58M138 83L142 87L150 79M123 104L127 108L135 100"/>
+      </g>
+    </g>
+    <rect x=".5" y=".5" width="639" height="229" rx="13.5" stroke="#B5D8EF" stroke-opacity=".14"/>
+  </g>
+</svg>

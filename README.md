@@ -1,5 +1,6 @@
 <!-- Profile content is self-contained; the local CV folder is reference material only. -->
 
+<a id="top"></a>
 <picture>
   <source media="(max-width: 600px)" srcset="assets/banner-compact.svg" />
   <img src="assets/banner.svg" alt="Shah Mohammad Rizvi — Software Engineer and Applied AI Researcher" width="1200" />
@@ -22,10 +23,13 @@ Based in **Dhaka, Bangladesh**. CSE graduate from **IUBAT**, class of **2026**, 
 
 <br clear="right" />
 
+> **4 IEEE conference papers** · **3 first-author publications** · **Industry + research**
+
 <p>
   <a href="#experience">Experience</a> &nbsp; · &nbsp;
   <a href="#selected-projects">Projects</a> &nbsp; · &nbsp;
   <a href="#research">Research</a> &nbsp; · &nbsp;
+  <a href="#approach">Approach</a> &nbsp; · &nbsp;
   <a href="#toolkit">Toolkit</a> &nbsp; · &nbsp;
   <a href="#connect">Connect</a>
 </p>
@@ -45,7 +49,9 @@ I develop and maintain applications across frontend, backend, databases, integra
 - **Production support:** UAT, automated testing, security remediation, and deployment workflows.
 
 ### CollabCircle
-**Founder · Part-time Researcher, June 2025–present**
+**Part-time Researcher · June 2025–present**
+
+Founder of CollabCircle.
 
 I conduct applied AI/ML research and build prototypes across computer vision, NLP, cybersecurity, healthcare, and forecasting. My work spans data preparation, reproducible experiments, model evaluation, and deployment.
 
@@ -54,44 +60,100 @@ I conduct applied AI/ML research and build prototypes across computer vision, NL
 <a id="selected-projects"></a>
 ## Selected projects
 
-Research ideas turned into working systems, alongside software built for everyday use.
+Research ideas turned into working systems, alongside software built for everyday use. Select a cover to explore the live project.
 
-### Orbit
+[AI & retrieval](#project-orbit) · [Forecasting](#project-solartwin) · [Security](#project-lensguard) · [Developer tools](#project-devkitcircle) · [Web inspection](#project-shieldcircle) · [Real-time apps](#project-auctionpulse)
+
+<a id="project-orbit"></a>
+<h3>
+  <a href="https://orbitai.streamlit.app/">
+    <picture>
+      <source media="(max-width: 600px)" srcset="assets/projects/orbit-compact.svg" />
+      <img src="assets/projects/orbit.svg" alt="Orbit — open the live project" width="1200" />
+    </picture>
+  </a>
+</h3>
+
 **Document intelligence** &nbsp; / &nbsp; [Try it](https://orbitai.streamlit.app/) · [Source](https://github.com/smri29/Orbit)
 
 A RAG research assistant for querying documents with local embeddings, persistent vector storage, and context-aware LLM responses.
 
 `Python` `LangChain` `Gemini` `Hugging Face` `ChromaDB`
 
-### SolarTwin AI
+<a id="project-solartwin"></a>
+<h3>
+  <a href="https://solartwinai.streamlit.app/">
+    <picture>
+      <source media="(max-width: 600px)" srcset="assets/projects/solartwin-compact.svg" />
+      <img src="assets/projects/solartwin.svg" alt="SolarTwin AI — open the live project" width="1200" />
+    </picture>
+  </a>
+</h3>
+
 **Solar forecasting** &nbsp; / &nbsp; [Try it](https://solartwinai.streamlit.app/) · [Source](https://github.com/smri29/SolarTwinUstt)
 
 A Universal Spatio-Temporal Transformer for multi-site solar forecasting across heterogeneous microgrids, delivered through an interactive Digital Twin dashboard.
 
 `Python` `Transformers` `Time-series forecasting` `Streamlit`
 
-### LENSGuard
+<a id="project-lensguard"></a>
+<h3>
+  <a href="https://lensguardapp.streamlit.app/">
+    <picture>
+      <source media="(max-width: 600px)" srcset="assets/projects/lensguard-compact.svg" />
+      <img src="assets/projects/lensguard.svg" alt="LENSGuard — open the live project" width="1200" />
+    </picture>
+  </a>
+</h3>
+
 **Network intrusion detection** &nbsp; / &nbsp; [Try it](https://lensguardapp.streamlit.app/) · [Source](https://github.com/smri29/LENSGuardApp) · [Paper](https://doi.org/10.1109/ICECTE69292.2026.11429313)
 
 A hybrid detection system combining a 1D-CNN for known attacks with a variational autoencoder for anomaly detection, supported by an interactive monitoring interface.
 
 `Python` `1D-CNN` `VAE` `Streamlit`
 
-### DevKitCircle
+<a id="project-devkitcircle"></a>
+<h3>
+  <a href="https://devkitcircle.vercel.app/">
+    <picture>
+      <source media="(max-width: 600px)" srcset="assets/projects/devkitcircle-compact.svg" />
+      <img src="assets/projects/devkitcircle.svg" alt="DevKitCircle — open the live project" width="1200" />
+    </picture>
+  </a>
+</h3>
+
 **Developer utilities** &nbsp; / &nbsp; [Explore tools](https://devkitcircle.vercel.app/)
 
 A suite of 30+ browser-based utilities for conversion, encoding, cryptography, formatting, and technical reference, with tool data processed locally in the browser.
 
 `Next.js` `TypeScript` `Web Crypto API` `PWA`
 
-### ShieldCircle
+<a id="project-shieldcircle"></a>
+<h3>
+  <a href="https://shieldcircle.vercel.app/">
+    <picture>
+      <source media="(max-width: 600px)" srcset="assets/projects/shieldcircle-compact.svg" />
+      <img src="assets/projects/shieldcircle.svg" alt="ShieldCircle — open the live project" width="1200" />
+    </picture>
+  </a>
+</h3>
+
 **Web security inspection** &nbsp; / &nbsp; [Explore scanner](https://shieldcircle.vercel.app/)
 
 An HTTP security-header and threat scanner with evidence, scoring, and remediation guidance, supported by rate limiting and automated tests.
 
 `Next.js` `TypeScript` `Upstash Redis` `Vitest` `Playwright`
 
-### AuctionPulse
+<a id="project-auctionpulse"></a>
+<h3>
+  <a href="https://auction-pulse.vercel.app/">
+    <picture>
+      <source media="(max-width: 600px)" srcset="assets/projects/auctionpulse-compact.svg" />
+      <img src="assets/projects/auctionpulse.svg" alt="AuctionPulse — open the live project" width="1200" />
+    </picture>
+  </a>
+</h3>
+
 **Real-time marketplace** &nbsp; / &nbsp; [Explore app](https://auction-pulse.vercel.app/) · [Source](https://github.com/smri29/AuctionPulse)
 
 An auction marketplace with live bidding, payment integration, JWT authentication, and role-based dashboards.
@@ -136,6 +198,15 @@ Benchmarked **ByteTrack, StrongSORT, and DeepOCSORT** on **MOT17, DanceTrack, an
 
 ---
 
+<a id="approach"></a>
+## How I work
+
+- **Evaluate under shared conditions.** Comparable baselines, reproducible experiments, and error analysis make model results useful. My tracking thesis uses a unified detection stream to isolate association behavior.
+- **Build beyond the model.** APIs, databases, access control, integration tests, and deployment are part of delivering a working system.
+- **Make systems understandable.** Clear interfaces and explanations of data handling help people use technical tools with confidence.
+
+---
+
 <a id="toolkit"></a>
 ## Technical toolkit
 
@@ -177,6 +248,13 @@ I founded **CollabCircle** to bring students and researchers together around app
 
 Interested in applied AI research, useful developer tools, or software with real-world impact? I'm happy to discuss collaborations and relevant engineering opportunities.
 
+<a href="mailto:smri29.ml@gmail.com">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/connect-compact.svg" />
+    <img src="assets/connect.svg" alt="Have a project or research question? Email Shah Mohammad Rizvi." width="1200" />
+  </picture>
+</a>
+
 **[Email me](mailto:smri29.ml@gmail.com)** · [LinkedIn](https://www.linkedin.com/in/smri29/) · [Portfolio](https://smri29net.vercel.app/) · [Kaggle](https://www.kaggle.com/shahmohammadrizvi)
 
 <details>
@@ -190,4 +268,7 @@ Interested in applied AI research, useful developer tools, or software with real
 
 </details>
 
-<p align="center"><sub>Shah Mohammad Rizvi · Dhaka, Bangladesh · Research, build, evaluate, improve.</sub></p>
+<p align="center">
+  <a href="#top">Back to top ↑</a><br />
+  <sub>Shah Mohammad Rizvi · Dhaka, Bangladesh · Research, build, evaluate, improve.</sub>
+</p>
