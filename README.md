@@ -1,269 +1,193 @@
-<!-- =========================
-     GitHub Profile README
-     Author: Shah Mohammad Rizvi
-========================= -->
+<!-- Profile content is self-contained; the local CV folder is reference material only. -->
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/banner-compact.svg" />
+  <img src="assets/banner.svg" alt="Shah Mohammad Rizvi — Software Engineer and Applied AI Researcher" width="1200" />
+</picture>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=245&text=Shah%20Mohammad%20Rizvi&fontAlign=50&fontAlignY=35&desc=AI%2FML%20Engineer%20%C2%B7%20Full-Stack%20Developer%20%C2%B7%20Researcher&descAlign=50&descAlignY=57&color=0:0B1020,30:111827,65:1E3A8A,100:06B6D4&fontColor=ffffff" alt="header"/>
+  <a href="https://smri29net.vercel.app/">Portfolio</a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/smri29/">LinkedIn</a> &nbsp; / &nbsp;
+  <a href="mailto:smri29.ml@gmail.com">Email</a> &nbsp; / &nbsp;
+  <a href="https://ieeexplore.ieee.org/author/623101097550733">IEEE Xplore</a>
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=22&pause=1200&color=7DD3FC&center=true&vCenter=true&width=980&lines=Building+research-grade+AI+systems+and+production+web+platforms;RAG+%7C+Computer+Vision+%7C+MERN+%7C+MLOps;From+Bangladesh+to+global+impact" alt="Typing SVG" />
-</p>
+<img src="assets/rizvi.jpeg" alt="Portrait of Shah Mohammad Rizvi" align="right" width="112" height="141" />
 
-<!-- Primary Links -->
-<p align="center">
-  <a href="mailto:smri29.ml@gmail.com">
-    <img src="https://img.shields.io/badge/Email-smri29.ml%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/smri29/">
-    <img src="https://img.shields.io/badge/LinkedIn-smri29-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://smri29net.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-smri29net.vercel.app-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.kaggle.com/shahmohammadrizvi">
-    <img src="https://img.shields.io/badge/Kaggle-shahmohammadrizvi-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
-  </a>
-</p>
+I build **production software and practical AI systems**—from enterprise workflows and real-time applications to retrieval, forecasting, and computer vision.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Open%20to-Jr%20AI%2FML%20Roles-059669?style=flat-square" />
-  <img src="https://img.shields.io/badge/Open%20to-Jr%20Full--Stack%20Roles-2563EB?style=flat-square" />
-  <img src="https://img.shields.io/badge/Availability-Immediate%20Full--Time-D97706?style=flat-square" />
-  <img src="https://img.shields.io/badge/Location-Dhaka%2C%20Bangladesh-334155?style=flat-square" />
-</p>
+Currently a **Junior Full-Stack Software Developer at Preneur Lab Digital** and a **part-time Researcher at CollabCircle**, where I also serve as founder.
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/smri29?style=flat-square&logo=github&label=Followers" />
-  <img src="https://img.shields.io/github/stars/smri29?style=flat-square&logo=github&label=Total%20Stars" />
-  <img src="https://komarev.com/ghpvc/?username=smri29&style=flat-square&label=Profile+Views" />
-</p>
+Based in **Dhaka, Bangladesh**. CSE graduate from **IUBAT**, class of **2026**, with a **3.81/4.00 CGPA**. I work in Bangla and English.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/smri29/smri29/main/smr.jpg" alt="Shah Mohammad Rizvi" width="420" />
-</p>
+<br clear="right" />
 
-<!-- Section Nav Buttons -->
-<p align="center">
-  <a href="#about"><img src="https://img.shields.io/badge/About-111827?style=for-the-badge&logoColor=white" /></a>
-  <a href="#core-capabilities"><img src="https://img.shields.io/badge/Capabilities-1E3A8A?style=for-the-badge&logoColor=white" /></a>
-  <a href="#project-galaxy"><img src="https://img.shields.io/badge/Project%20Galaxy-0EA5E9?style=for-the-badge&logoColor=white" /></a>
-  <a href="#top-languages-showcase"><img src="https://img.shields.io/badge/Top%20Languages-0F766E?style=for-the-badge&logoColor=white" /></a>
-  <a href="#tech-stack"><img src="https://img.shields.io/badge/Tech%20Stack-334155?style=for-the-badge&logoColor=white" /></a>
-  <a href="#contribution-snake"><img src="https://img.shields.io/badge/Snake-16A34A?style=for-the-badge&logoColor=white" /></a>
-  <a href="#collabcircle"><img src="https://img.shields.io/badge/CollabCircle-2563EB?style=for-the-badge&logoColor=white" /></a>
-  <a href="#collaboration--hiring"><img src="https://img.shields.io/badge/Hiring-D97706?style=for-the-badge&logoColor=white" /></a>
+<p>
+  <a href="#experience">Experience</a> &nbsp; · &nbsp;
+  <a href="#selected-projects">Projects</a> &nbsp; · &nbsp;
+  <a href="#research">Research</a> &nbsp; · &nbsp;
+  <a href="#toolkit">Toolkit</a> &nbsp; · &nbsp;
+  <a href="#connect">Connect</a>
 </p>
 
 ---
 
-<a id="about"></a>
-## 👨‍💻 About
+<a id="experience"></a>
+## Experience
 
-I build **research-grade AI systems** and **production-ready full-stack applications** end-to-end — from data and model pipelines to deployment and user-facing delivery.
+### Preneur Lab Digital
+**Junior Full-Stack Software Developer · March 2026–present**
 
-- 🎓 BSc in CSE (IUBAT)  
-- 🧠 Focus: **RAG**, **Computer Vision**, **Time-Series**, **Security AI**, **Applied ML**  
-- 🚀 Delivery stack: **Python / FastAPI / Streamlit / MERN / Docker / CI/CD**  
-- 👥 Founder of **CollabCircle**  
-- 🌐 Languages: **Bangla, English**
+I develop and maintain applications across frontend, backend, databases, integrations, testing, and deployment.
 
----
+- **Enterprise operations:** project and financial workflows, approvals, role-based access, and external integrations using Next.js, TypeScript, FastAPI, PostgreSQL, Firebase, and GCP.
+- **Real-time systems:** canteen operations, reporting, authentication, and device synchronization using PHP, MySQL, Node.js, and Socket.io.
+- **Production support:** UAT, automated testing, security remediation, and deployment workflows.
 
-<a id="core-capabilities"></a>
-## ⚡ Core Capabilities
+### CollabCircle
+**Founder · Part-time Researcher, June 2025–present**
 
-### 🧠 AI/ML Engineering
-RAG assistants, predictive modeling, explainability (SHAP), robust evaluation workflows, reproducible experiments.
-
-### 🌐 Full-Stack Engineering
-Scalable MERN systems, secure authentication, API-first architecture, real-time apps with Socket.io.
-
-### 🚢 Deployment & MLOps
-Dockerized services, cloud deployment (Render/Vercel/Streamlit), delivery-focused iteration.
-
-### 📝 Research & Communication
-Publication-driven methodology, technical writing, and practical benchmark design.
+I conduct applied AI/ML research and build prototypes across computer vision, NLP, cybersecurity, healthcare, and forecasting. My work spans data preparation, reproducible experiments, model evaluation, and deployment.
 
 ---
 
-<a id="project-galaxy"></a>
-## 🌌 Project Galaxy
+<a id="selected-projects"></a>
+## Selected projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
+Research ideas turned into working systems, alongside software built for everyday use.
 
-### 🧠 AI / ML Live Systems
-- **🛰️ Orbit**  
-  [GitHub](https://github.com/smri29/Orbit) • [Live](https://orbitai.streamlit.app/)  
-  <img src="https://img.shields.io/badge/Status-Active-16A34A?style=flat-square" />
+### Orbit
+**Document intelligence** &nbsp; / &nbsp; [Try it](https://orbitai.streamlit.app/) · [Source](https://github.com/smri29/Orbit)
 
-- **☀️ SolarTwin AI**  
-  [GitHub](https://github.com/smri29/SolarTwinUstt) • [Live](https://solartwinai.streamlit.app/)  
-  <img src="https://img.shields.io/badge/Status-Active-16A34A?style=flat-square" />
+A RAG research assistant for querying documents with local embeddings, persistent vector storage, and context-aware LLM responses.
 
-- **🧪 SafeSkin AI**  
-  [GitHub](https://github.com/smri29/SafeSkinAI) • [Live](https://safeskinai.streamlit.app/)  
-  <img src="https://img.shields.io/badge/Status-Active-16A34A?style=flat-square" />
+`Python` `LangChain` `Gemini` `Hugging Face` `ChromaDB`
 
-- **🛡️ LENSGuard**  
-  [GitHub](https://github.com/smri29/LENSGuardApp) • [Live](https://lensguardapp.streamlit.app/#hybrid-1-d-cnn-vae-network-intrusion-detection)  
-  <img src="https://img.shields.io/badge/Status-Active-16A34A?style=flat-square" />
+### SolarTwin AI
+**Solar forecasting** &nbsp; / &nbsp; [Try it](https://solartwinai.streamlit.app/) · [Source](https://github.com/smri29/SolarTwinUstt)
 
-- **🎯 RobustMOTOcclusion**  
-  [GitHub](https://github.com/smri29/RobustMOTOcclusion) • [Live](https://robustmot.streamlit.app/)  
-  <img src="https://img.shields.io/badge/Status-Active-16A34A?style=flat-square" />
+A Universal Spatio-Temporal Transformer for multi-site solar forecasting across heterogeneous microgrids, delivered through an interactive Digital Twin dashboard.
 
-    </td>
-    <td width="50%" valign="top">
+`Python` `Transformers` `Time-series forecasting` `Streamlit`
 
-### 🌐 Full-Stack / Backend Products
-- **🚗 Vehicle Management System**  
-  [GitHub](https://github.com/smri29/VMS-MERN-Stack) • [Live](https://vms-mern-stack.onrender.com/)  
-  <img src="https://img.shields.io/badge/Status-Active-16A34A?style=flat-square" />
+### LENSGuard
+**Network intrusion detection** &nbsp; / &nbsp; [Try it](https://lensguardapp.streamlit.app/) · [Source](https://github.com/smri29/LENSGuardApp) · [Paper](https://doi.org/10.1109/ICECTE69292.2026.11429313)
 
-- **🔴 BidPulse**  
-  [GitHub](https://github.com/smri29/BidPulse) • [Live](https://bid-pulse.vercel.app/)  
-  <img src="https://img.shields.io/badge/Status-Active-16A34A?style=flat-square" />
+A hybrid detection system combining a 1D-CNN for known attacks with a variational autoencoder for anomaly detection, supported by an interactive monitoring interface.
 
-- **🧩 Mini-E-Commerce-API**  
-  [GitHub](https://github.com/smri29/Mini-E-Commerce-API) • [Live](https://ecommerceapi-pg15.onrender.com/)  
-  <img src="https://img.shields.io/badge/Status-Active-16A34A?style=flat-square" />
+`Python` `1D-CNN` `VAE` `Streamlit`
 
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+### DevKitCircle
+**Developer utilities** &nbsp; / &nbsp; [Explore tools](https://devkitcircle.vercel.app/)
 
-### 📚 Research / Dataset Work
-- **Sex Education Discourse N-gram (US/UK 1922–2022)**  
-  [GitHub](https://github.com/smri29/Sex-Education-Discourse-Ngram-US-UK-1922-2022)  
-  <img src="https://img.shields.io/badge/Status-Published-2563EB?style=flat-square" />
+A suite of 30+ browser-based utilities for conversion, encoding, cryptography, formatting, and technical reference, with tool data processed locally in the browser.
 
-- **Research direction highlights**  
-  RAG systems • Tracking under occlusion • Applied health AI • Explainability-first ML
+`Next.js` `TypeScript` `Web Crypto API` `PWA`
 
-    </td>
-    <td width="50%" valign="top">
+### ShieldCircle
+**Web security inspection** &nbsp; / &nbsp; [Explore scanner](https://shieldcircle.vercel.app/)
 
-### 🛠️ Ongoing Builds
-- **PyForge** — [GitHub](https://github.com/smri29/PyForge)  
-  <img src="https://img.shields.io/badge/Ongoing-Live%20Soon-D97706?style=flat-square" />
+An HTTP security-header and threat scanner with evidence, scoring, and remediation guidance, supported by rate limiting and automated tests.
 
-- **CampusFind** — [GitHub](https://github.com/smri29/CampusFind)  
-  <img src="https://img.shields.io/badge/Private-Ongoing-475569?style=flat-square" />
+`Next.js` `TypeScript` `Upstash Redis` `Vitest` `Playwright`
 
-- **CollabCircle Platform** — [GitHub](https://github.com/smri29/CollabCircle)  
-  <img src="https://img.shields.io/badge/Ongoing-Live%20Soon-D97706?style=flat-square" />
+### AuctionPulse
+**Real-time marketplace** &nbsp; / &nbsp; [Explore app](https://auction-pulse.vercel.app/) · [Source](https://github.com/smri29/AuctionPulse)
 
-    </td>
-  </tr>
-</table>
+An auction marketplace with live bidding, payment integration, JWT authentication, and role-based dashboards.
+
+`React` `Node.js` `Express` `MongoDB` `Socket.io`
+
+<details>
+<summary><strong>More projects &amp; open data</strong></summary>
+
+- **[SafeSkinAI](https://github.com/smri29/SafeSkinAI)** — computational toxicology using XGBoost and molecular fingerprints. [Demo](https://safeskinai.streamlit.app/)
+- **[RobustMOTOcclusion](https://github.com/smri29/RobustMOTOcclusion)** — multi-object tracking and occlusion robustness. [Demo](https://robustmot.streamlit.app/)
+- **[CollabScan](https://collabscan.vercel.app/)** — QR generation and camera/image scanning in the browser.
+- **[Vehicle Management System](https://github.com/smri29/VMS---Vehicle-Management-System)** — a full-stack vehicle-management application. [Demo](https://vms-mern-stack.onrender.com/)
+- **[Mini E-Commerce API](https://github.com/smri29/Mini-E-Commerce-API)** — a backend API for e-commerce workflows. [API](https://ecommerceapi-pg15.onrender.com/)
+- **[Sex Education Discourse Dataset](https://www.kaggle.com/datasets/shahmohammadrizvi/sex-education-discourse-us-uk-ngrams-1922-2022)** — US/UK n-gram frequency time series spanning 1922–2022. [Source](https://github.com/smri29/Sex-Education-Discourse-Ngram-US-UK-1922-2022)
+
+</details>
 
 ---
 
-<a id="top-languages-showcase"></a>
-## 🧠 Top Languages Showcase
+<a id="research"></a>
+## Publications & thesis
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=3776AB" />
-  <img src="https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-  <img src="https://img.shields.io/badge/TypeScript-111827?style=for-the-badge&logo=typescript&logoColor=3178C6" />
-  <img src="https://img.shields.io/badge/SQL-111827?style=for-the-badge&logo=postgresql&logoColor=336791" />
-</p>
+Four IEEE conference publications across network security, computational toxicology, and healthcare ML. [Author profile →](https://ieeexplore.ieee.org/author/623101097550733)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/C%2B%2B-1E293B?style=for-the-badge&logo=c%2B%2B&logoColor=00599C" />
-  <img src="https://img.shields.io/badge/Java-1E293B?style=for-the-badge&logo=openjdk&logoColor=EA2D2E" />
-  <img src="https://img.shields.io/badge/Dart-1E293B?style=for-the-badge&logo=dart&logoColor=0175C2" />
-  <img src="https://img.shields.io/badge/Bash-1E293B?style=for-the-badge&logo=gnubash&logoColor=4EAA25" />
-</p>
+1. **[LENS-Guard: A Lightweight Hybrid VAE-CNN for High-Recall Detection of Known and Unknown Network Intrusions](https://doi.org/10.1109/ICECTE69292.2026.11429313)**<br />
+   ICECTE 2026 · First author
 
----
+2. **[Reproducible Machine Learning Pipeline for Predicting Cosmetic Chemical Carcinogenicity and Reproductive Toxicity Using Molecular Descriptors and Fingerprints](https://doi.org/10.1109/ICCIT68739.2025.11491307)**<br />
+   ICCIT 2025 · First author
 
-<a id="tech-stack"></a>
-## 🧰 Tech Stack
+3. **[Clinical vs. Ultrasound for PCOS Detection: A Calibrated, Leakage-Safe, Real-Time Benchmark](https://doi.org/10.1109/ICCIT68739.2025.11552594)**<br />
+   ICCIT 2025 · Co-author
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,sklearn,react,nextjs,nodejs,express,mongodb,fastapi,flask,docker,git,github,linux,cpp,java,dart,flutter,mysql,postgres&perline=11" />
-</p>
+4. **[Voice-Based Parkinson Disease Detection Using SVM & XGBoost](https://doi.org/10.1109/QPAIN66474.2025.11172195)**<br />
+   QPAIN 2025 · First author
 
-<p align="center">
-  <img src="https://img.shields.io/badge/LangChain-0F172A?style=flat-square" />
-  <img src="https://img.shields.io/badge/ChromaDB-334155?style=flat-square" />
-  <img src="https://img.shields.io/badge/SHAP-0EA5E9?style=flat-square" />
-  <img src="https://img.shields.io/badge/Socket.io-111827?style=flat-square&logo=socketdotio&logoColor=white" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=111827" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
-</p>
+### Undergraduate thesis
+**Diagnosing Modern Tracking-by-Detection Multi-Object Trackers Under Nonlinear Motion and High-Density Crowds**
+
+Benchmarked **ByteTrack, StrongSORT, and DeepOCSORT** on **MOT17, DanceTrack, and MOT20**, using a unified detection stream and runtime protocol to isolate association behavior. Evaluated HOTA, IDF1, identity switches, temporal stability, occlusion robustness, and accuracy–efficiency trade-offs.
 
 ---
 
-<a id="contribution-snake"></a>
-## 🐍 Contribution Snake
+<a id="toolkit"></a>
+## Technical toolkit
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/smri29/smri29/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/smri29/smri29/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/smri29/smri29/output/github-contribution-grid-snake-dark.svg" />
-  </picture>
-</p>
+| Area | Technologies & practices |
+| :--- | :--- |
+| **Software** | Python, TypeScript, JavaScript, PHP · React, Next.js, FastAPI, Node.js, Express |
+| **AI & data** | PyTorch, TensorFlow, scikit-learn, XGBoost, OpenCV · Pandas, NumPy |
+| **Retrieval & GenAI** | LangChain, Hugging Face, Gemini, ChromaDB · Embeddings, RAG, AI agents |
+| **Databases & cloud** | PostgreSQL, MySQL, MongoDB · GCP, Cloud Run, Firebase, Docker |
+| **Quality & delivery** | Playwright, Vitest, Postman, GitHub Actions · CI/CD, API testing, integration and E2E testing |
+| **Systems** | REST APIs, RBAC, JWT, SSO/MFA, Socket.io · Windows Server, Apache |
 
----
+<details>
+<summary><strong>Education &amp; selected training</strong></summary>
 
-<a id="collabcircle"></a>
-## 🌐 CollabCircle
+**BSc in Computer Science & Engineering**<br />
+International University of Business Agriculture and Technology (IUBAT) · 2022–2026<br />
+**CGPA: 3.81/4.00**
 
-A research-first student community focused on AI collaboration, learning, and real-world project execution.
+- Machine Learning with Python — EDGE Bangladesh, November 2024–May 2025.
+- App Development with Flutter — Ostad, May 2024–January 2025.
+- Artificial Intelligence Fundamentals — IBM SkillsBuild, 2025.
+- Kaggle coursework in Python, Pandas, machine learning, feature engineering, visualization, deep learning, and computer vision.
 
-<p align="center">
-  <a href="https://www.facebook.com/collabcircle.official/">
-    <img src="https://img.shields.io/badge/Facebook-CollabCircle-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="CollabCircle Facebook" />
-  </a>
-  <a href="https://www.linkedin.com/company/collabcircle-official/">
-    <img src="https://img.shields.io/badge/LinkedIn-CollabCircle-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="CollabCircle LinkedIn" />
-  </a>
-  <a href="https://www.instagram.com/collabcircle.official/">
-    <img src="https://img.shields.io/badge/Instagram-CollabCircle-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="CollabCircle Instagram" />
-  </a>
-  <a href="https://www.youtube.com/@collabcircle.official">
-    <img src="https://img.shields.io/badge/YouTube-CollabCircle-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="CollabCircle YouTube" />
-  </a>
-</p>
+</details>
 
 ---
 
-## 📌 Current Focus
+## Building with CollabCircle
 
-- Scaling **Orbit** into stronger multi-agent RAG workflows  
-- Improving occlusion robustness in **RobustMOTOcclusion**  
-- Shipping production releases for **PyForge**, **CampusFind**, and **CollabCircle**
+I founded **CollabCircle** to bring students and researchers together around applied AI, shared learning, and practical projects. Alongside research, I build tools that turn those ideas into useful software.
 
----
-
-<a id="collaboration--hiring"></a>
-## 🤝 Collaboration & Hiring
-
-I’m open to:
-
-- **Jr AI/ML Engineer** roles  
-- **Jr Full-Stack Developer** roles  
-- **AI-integrated product engineering** opportunities  
-- **Research collaborations and internships**
-
-<p align="left">
-  <a href="mailto:smri29.ml@gmail.com"><img src="https://img.shields.io/badge/Email-smri29.ml%40gmail.com-0F172A?style=flat&logo=gmail&logoColor=EA4335"/></a>
-  <a href="mailto:smrizvi.i29@gmail.com"><img src="https://img.shields.io/badge/Alternate-smrizvi.i29%40gmail.com-334155?style=flat&logo=gmail&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/smri29/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white"/></a>
-  <a href="https://smri29net.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=flat&logo=vercel&logoColor=white"/></a>
-</p>
+[Platform](https://collabcircleofficial.vercel.app/) · [Source](https://github.com/smri29/CollabCircle) · [LinkedIn](https://www.linkedin.com/company/collabcircle-official/) · [Facebook](https://www.facebook.com/collabcircle.official/) · [Instagram](https://www.instagram.com/collabcircle.official/) · [YouTube](https://www.youtube.com/@collabcircle.official)
 
 ---
 
-<p align="center">
-  <sub>Built with precision, shipped with purpose. © Shah Mohammad Rizvi</sub>
-</p>
+<a id="connect"></a>
+## Let's connect
+
+Interested in applied AI research, useful developer tools, or software with real-world impact? I'm happy to discuss collaborations and relevant engineering opportunities.
+
+**[Email me](mailto:smri29.ml@gmail.com)** · [LinkedIn](https://www.linkedin.com/in/smri29/) · [Portfolio](https://smri29net.vercel.app/) · [Kaggle](https://www.kaggle.com/shahmohammadrizvi)
+
+<details>
+<summary>Contribution trail</summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/smri29/smri29/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/smri29/smri29/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/smri29/smri29/output/github-contribution-grid-snake.svg" alt="Animated snake tracing Shah Mohammad Rizvi's GitHub contribution grid" width="100%" />
+</picture>
+
+</details>
+
+<p align="center"><sub>Shah Mohammad Rizvi · Dhaka, Bangladesh · Research, build, evaluate, improve.</sub></p>

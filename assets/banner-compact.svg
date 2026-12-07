@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="280" viewBox="0 0 640 280" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Shah Mohammad Rizvi — Software Engineer and Applied AI Researcher</title>
+  <desc id="desc">A compact midnight-blue engineering notebook with a cyan graph motif.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="640" y2="280" gradientUnits="userSpaceOnUse"><stop stop-color="#0B1220"/><stop offset="1" stop-color="#13263C"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#B5D8EF" stroke-opacity="0.055"/></pattern>
+    <clipPath id="frame"><rect width="640" height="280" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="640" height="280" fill="url(#background)"/>
+    <rect width="640" height="280" fill="url(#grid)"/>
+    <path d="M0 1.5H640" stroke="#67E8F9" stroke-width="3"/>
+    <text x="32" y="44" fill="#67E8F9" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="15" letter-spacing="2">SMR / ENGINEERING NOTES</text>
+    <text x="30" y="106" fill="#F1F5F9" font-family="'DejaVu Sans', Arial, sans-serif" font-size="43" font-weight="700" letter-spacing="-1.8">Shah Mohammad Rizvi</text>
+    <g fill="#BBD0E6" font-family="'DejaVu Sans', Arial, sans-serif" font-size="24">
+      <text x="32" y="147">Software Engineer</text><text x="32" y="180">Applied AI Researcher</text>
+    </g>
+    <text x="32" y="244" fill="#9DB2C9" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="15" letter-spacing="1">DHAKA, BANGLADESH</text>
+    <path d="M414 233L466 177L516 209L583 151L641 189M466 177L583 151M516 209L641 189" stroke="#67E8F9" stroke-opacity="0.65" stroke-width="2"/>
+    <g fill="#13263C" stroke="#67E8F9" stroke-width="2"><circle cx="414" cy="233" r="4"/><circle cx="466" cy="177" r="5"/><circle cx="516" cy="209" r="4"/><circle cx="583" cy="151" r="5"/></g>
+    <rect x="0.5" y="0.5" width="639" height="279" rx="13.5" stroke="#B5D8EF" stroke-opacity="0.12"/>
+  </g>
+</svg>
