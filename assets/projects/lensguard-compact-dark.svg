@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="250" viewBox="0 0 640 250" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">LENSGuard — applied security research</title>
+  <desc id="desc">Known attacks. Unseen anomalies.. Conceptual project illustration.</desc>
+  <defs><clipPath id="frame"><rect x=".5" y=".5" width="639" height="249" rx="16"/></clipPath></defs>
+  <g clip-path="url(#frame)">
+    <rect width="640" height="250" fill="#101B25"/>
+    <text x="30" y="39" fill="#DCC292" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1.6">03 / SELECTED WORK</text><text x="28" y="112" fill="#F0EEE8" font-family="Georgia, 'DejaVu Serif', serif" font-size="44" letter-spacing="-.8">LENSGuard</text><text x="30" y="153" fill="#B1BDC6" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="20" >Known attacks. Unseen anomalies.</text><text x="30" y="218" fill="#DCC292" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1">APPLIED SECURITY RESEARCH</text><g color="#DCC292" transform="translate(438 102) scale(.61)">
+      <g stroke="currentColor" stroke-width="2" fill="none">
+        <path d="M164 17L218 38V75C218 104 196 123 164 139C132 123 110 104 110 75V38Z"/>
+        <path d="M164 35L201 49V76C201 95 187 110 164 123C141 110 127 95 127 76V49Z" opacity=".3"/>
+        <path d="M142 76L157 91L184 61" stroke-width="3"/>
+        <path d="M18 47H63L80 64H109M18 109H63L80 92H109M219 77H291"/>
+        <circle cx="18" cy="47" r="5"/><circle cx="18" cy="109" r="5"/><circle cx="296" cy="77" r="5"/>
+        <path d="M36 33H63M36 123H63" opacity=".3"/>
+      </g></g>
+  </g>
+  <rect x=".5" y=".5" width="639" height="249" rx="16" stroke="#35434C"/>
+</svg>

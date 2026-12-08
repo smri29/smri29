@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="250" viewBox="0 0 640 250" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">SolarTwin AI — spatio-temporal forecasting</title>
+  <desc id="desc">Learning across solar microgrids. Conceptual project illustration.</desc>
+  <defs><clipPath id="frame"><rect x=".5" y=".5" width="639" height="249" rx="16"/></clipPath></defs>
+  <g clip-path="url(#frame)">
+    <rect width="640" height="250" fill="#101B25"/>
+    <text x="30" y="39" fill="#DCC292" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1.6">02 / SELECTED WORK</text><text x="28" y="112" fill="#F0EEE8" font-family="Georgia, 'DejaVu Serif', serif" font-size="44" letter-spacing="-.8">SolarTwin AI</text><text x="30" y="153" fill="#B1BDC6" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="20" >Learning across solar microgrids</text><text x="30" y="218" fill="#DCC292" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1">SPATIO-TEMPORAL FORECASTING</text><g color="#DCC292" transform="translate(438 102) scale(.61)">
+      <g stroke="currentColor" stroke-width="2" fill="none">
+        <circle cx="64" cy="49" r="18"/>
+        <path d="M64 17V9M64 89V81M32 49H24M104 49H96M41 26L35 20M93 78L87 72M41 72L35 78M93 20L87 26"/>
+        <path d="M113 120H299M113 120V24" opacity=".3"/>
+        <path d="M120 100C139 100 139 58 158 58S177 93 196 78S215 32 234 46S253 75 272 42S291 30 300 22"/>
+        <path d="M120 111C146 111 146 82 172 82S198 99 224 68S266 80 300 52" opacity=".4" stroke-dasharray="5 6"/>
+        <path d="M29 117L37 95H88L96 117ZM37 106H88M54 95L51 117M71 95L74 117"/>
+      </g></g>
+  </g>
+  <rect x=".5" y=".5" width="639" height="249" rx="16" stroke="#35434C"/>
+</svg>

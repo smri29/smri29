@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">ShieldCircle — web security inspection</title>
+  <desc id="desc">Inspect. Understand. Strengthen.. Conceptual project illustration.</desc>
+  <defs><clipPath id="frame"><rect x=".5" y=".5" width="1199" height="229" rx="16"/></clipPath></defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="230" fill="#101B25"/>
+    <path d="M812 0H1200V230H812Z" fill="#172733"/><path d="M812 26V204" stroke="#35434C"/><text x="44" y="39" fill="#DCC292" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1.6">05 / SELECTED WORK</text><text x="42" y="112" fill="#F0EEE8" font-family="Georgia, 'DejaVu Serif', serif" font-size="54" letter-spacing="-.8">ShieldCircle</text><text x="44" y="154" fill="#B1BDC6" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="20" >Inspect. Understand. Strengthen.</text><text x="44" y="201" fill="#DCC292" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1">WEB SECURITY INSPECTION</text><g color="#DCC292" transform="translate(828 40)">
+      <g stroke="currentColor" stroke-width="2" fill="none">
+        <rect x="29" y="18" width="205" height="124" rx="12"/>
+        <path d="M29 43H234M47 66H142M47 87H126M47 108H111" opacity=".5"/>
+        <circle cx="44" cy="31" r="2"/><circle cx="56" cy="31" r="2"/><circle cx="68" cy="31" r="2"/>
+        <path d="M234 57L276 73V102C276 121 260 136 234 149C208 136 192 121 192 102V73Z" fill="#172733"/>
+        <path d="M216 102L229 115L252 87" stroke-width="3"/>
+        <path d="M154 62L158 66L166 58M138 83L142 87L150 79M123 104L127 108L135 100"/>
+      </g></g><path d="M1141 27H1165V51M1165 27L1141 51" stroke="#DCC292" stroke-width="1.5"/>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="229" rx="16" stroke="#35434C"/>
+</svg>

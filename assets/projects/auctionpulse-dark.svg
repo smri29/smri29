@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">AuctionPulse — real-time software</title>
+  <desc id="desc">Keeping every bid in sync. Conceptual project illustration.</desc>
+  <defs><clipPath id="frame"><rect x=".5" y=".5" width="1199" height="229" rx="16"/></clipPath></defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="230" fill="#101B25"/>
+    <path d="M812 0H1200V230H812Z" fill="#172733"/><path d="M812 26V204" stroke="#35434C"/><text x="44" y="39" fill="#DCC292" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1.6">06 / SELECTED WORK</text><text x="42" y="112" fill="#F0EEE8" font-family="Georgia, 'DejaVu Serif', serif" font-size="54" letter-spacing="-.8">AuctionPulse</text><text x="44" y="154" fill="#B1BDC6" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="20" >Keeping every bid in sync</text><text x="44" y="201" fill="#DCC292" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1">REAL-TIME SOFTWARE</text><g color="#DCC292" transform="translate(828 40)">
+      <g stroke="currentColor" stroke-width="2" fill="none">
+        <circle cx="164" cy="78" r="58" opacity=".15"/>
+        <circle cx="164" cy="78" r="42" opacity=".35"/>
+        <path d="M14 78H75L88 57L104 106L122 62L135 78H194L211 45L230 113L245 78H308"/>
+        <circle cx="164" cy="78" r="7" fill="#172733"/>
+        <path d="M57 29H109M219 134H273M57 29V42M273 134V121" opacity=".4"/>
+        <circle cx="14" cy="78" r="4"/><circle cx="308" cy="78" r="4"/>
+      </g></g><path d="M1141 27H1165V51M1165 27L1141 51" stroke="#DCC292" stroke-width="1.5"/>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="229" rx="16" stroke="#35434C"/>
+</svg>

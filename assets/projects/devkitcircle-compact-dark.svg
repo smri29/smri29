@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="250" viewBox="0 0 640 250" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">DevKitCircle — tools for developers</title>
+  <desc id="desc">Everyday utilities, in your browser. Conceptual project illustration.</desc>
+  <defs><clipPath id="frame"><rect x=".5" y=".5" width="639" height="249" rx="16"/></clipPath></defs>
+  <g clip-path="url(#frame)">
+    <rect width="640" height="250" fill="#101B25"/>
+    <text x="30" y="39" fill="#DCC292" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1.6">04 / SELECTED WORK</text><text x="28" y="112" fill="#F0EEE8" font-family="Georgia, 'DejaVu Serif', serif" font-size="44" letter-spacing="-.8">DevKitCircle</text><text x="30" y="153" fill="#B1BDC6" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="20" >Everyday utilities, in your browser</text><text x="30" y="218" fill="#DCC292" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1">TOOLS FOR DEVELOPERS</text><g color="#DCC292" transform="translate(438 102) scale(.61)">
+      <g stroke="currentColor" stroke-width="2" fill="none">
+        <rect x="39" y="18" width="244" height="124" rx="12"/>
+        <path d="M39 43H283" opacity=".4"/>
+        <circle cx="54" cy="31" r="2"/><circle cx="66" cy="31" r="2"/><circle cx="78" cy="31" r="2"/>
+        <rect x="55" y="58" width="62" height="64" rx="7" opacity=".4"/>
+        <rect x="130" y="58" width="62" height="64" rx="7" opacity=".4"/>
+        <rect x="205" y="58" width="62" height="64" rx="7" opacity=".4"/>
+        <path d="M79 77L67 90L79 103M93 77L105 90L93 103M141 79L151 89L141 99M157 100H176M219 84H253M219 97H253M231 75L226 107M245 75L240 107"/>
+      </g></g>
+  </g>
+  <rect x=".5" y=".5" width="639" height="249" rx="16" stroke="#35434C"/>
+</svg>
