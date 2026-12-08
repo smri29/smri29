@@ -1,0 +1,11 @@
+# Local Python caches
+__pycache__/
+*.py[cod]
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Generated contribution animation output
+/dist/

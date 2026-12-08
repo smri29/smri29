@@ -1,5 +1,3 @@
-<!-- Reference CVs are not required for this profile or its generated assets. -->
-
 <a id="top"></a>
 
 <picture>
