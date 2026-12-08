@@ -46,17 +46,17 @@ WORKFLOW = (
     ('Support & maintenance', ('Support', '& maintain'), ('Incident response', 'Care & continuity'), 'Triage issues, communicate with users, maintain dependencies, address incidents, and feed operational learning into the next cycle.', 'Ongoing support and a continuously improving system.'),
 )
 BUTTONS = {
-    'portfolio': ('Portfolio', 140, False), 'linkedin': ('LinkedIn', 140, False),
-    'email': ('Email', 140, True), 'ieee': ('IEEE Xplore', 140, False),
-    'github': ('GitHub', 140, False), 'kaggle': ('Kaggle', 140, False),
-    'live': ('Live Demo', 140, True), 'source': ('GitHub Code', 140, False),
-    'paper': ('Read Paper', 140, False), 'platform': ('CollabCircle', 140, True),
-    'facebook': ('Facebook', 140, False), 'instagram': ('Instagram', 140, False),
-    'youtube': ('YouTube', 140, False), 'top': ('Back to top', 140, False),
-    'nav-experience': ('Experience', 122, False), 'nav-projects': ('Projects', 122, False),
-    'nav-research': ('Research', 122, False), 'nav-approach': ('How I work', 122, False),
-    'nav-toolkit': ('Toolkit', 122, False), 'nav-connect': ('Contact', 122, False),
-    'nav-collabcircle': ('CollabCircle', 122, False),
+    'portfolio': ('Portfolio', 124, False), 'linkedin': ('LinkedIn', 124, False),
+    'email': ('Email', 124, True), 'ieee': ('IEEE Xplore', 124, False),
+    'github': ('GitHub', 124, False), 'kaggle': ('Kaggle', 124, False),
+    'live': ('Live Demo', 124, True), 'source': ('GitHub Code', 124, False),
+    'paper': ('Read Paper', 124, False), 'platform': ('CollabCircle', 124, True),
+    'facebook': ('Facebook', 124, False), 'instagram': ('Instagram', 124, False),
+    'youtube': ('YouTube', 124, False), 'top': ('Back to top', 124, False),
+    'nav-experience': ('Experience', 112, False), 'nav-projects': ('Projects', 112, False),
+    'nav-research': ('Research', 112, False), 'nav-approach': ('How I work', 112, False),
+    'nav-toolkit': ('Toolkit', 112, False), 'nav-connect': ('Contact', 112, False),
+    'nav-collabcircle': ('CollabCircle', 112, False),
 }
 
 
@@ -135,77 +135,69 @@ def illustration(slug, c, a):
 def render_project(project, index, compact, theme):
     slug,name,category,description,light,dark=project
     c=THEMES[theme];a=dark if theme=='dark' else light
-    width,height=(640,375) if compact else (1200,300)
-    x=30 if compact else 46
-    content=f'<circle cx="{width-100}" cy="{height-10}" r="230" fill="{a}" fill-opacity=".05"/>'
-    content+=f'<path d="M1 26V{height-26}" stroke="{a}" stroke-width="3"/>'
-    content+=text(x,39 if compact else 54,category,12 if compact else 13,a,MONO,'letter-spacing="1.3"')
-    content+=text(x-2,99 if compact else 124,name,43 if compact else 53,c['ink'],extra='font-weight="700" letter-spacing="-1.4"')
-    content+=text(x,140 if compact else 170,description,20 if compact else 23,c['muted'])
-    if not compact:
-        content+=f'<path d="M{x} 228H{x+54}" stroke="{a}" stroke-width="2"/>'
-    transform='translate(89 168) scale(1.05 .88)' if compact else 'translate(716 45)'
+    width,height=(640,190) if compact else (1200,210)
+    x=26 if compact else 40
+    content=f'<circle cx="{width-90}" cy="{height}" r="180" fill="{a}" fill-opacity=".05"/>'
+    content+=f'<path d="M1 20V{height-20}" stroke="{a}" stroke-width="3"/>'
+    content+=text(x,27 if compact else 36,category,9 if compact else 11,a,MONO,'letter-spacing=".8"')
+    content+=text(x-1,77 if compact else 97,name,31 if compact else 43,c['ink'],extra='font-weight="700" letter-spacing="-.8"')
+    content+=text(x,115 if compact else 139,description,14 if compact else 19,c['muted'])
+    content+=f'<path d="M{x} {153 if compact else 174}H{x+42}" stroke="{a}" stroke-width="2"/>'
+    transform='translate(365 34) scale(.57)' if compact else 'translate(814 27) scale(.76)'
     content+=f'<g transform="{transform}">{illustration(slug,c,a)}</g>'
     return shell(width,height,theme,f'{name} — {category.lower()}',f'{description} Conceptual interface illustration; not an application screenshot.',content)
 
 
 def render_banner(compact, theme):
-    c=THEMES[theme];width,height=(640,580) if compact else (1200,450)
+    c=THEMES[theme];width,height=(640,280) if compact else (1200,300)
     portrait=base64.b64encode((ROOT/'assets/rizvi.jpeg').read_bytes()).decode('ascii')
-    px,py,pw,ph=(456,61,132,167) if compact else (935,80,178,225)
-    content=f'''<defs><clipPath id="portrait"><rect x="{px}" y="{py}" width="{pw}" height="{ph}" rx="10"/></clipPath>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="{c['rule']}" stroke-opacity=".19"/></pattern></defs>
+    px,py,pw,ph=(490,34,100,126) if compact else (977,37,150,189)
+    content=f'''<defs><clipPath id="portrait"><rect x="{px}" y="{py}" width="{pw}" height="{ph}" rx="8"/></clipPath>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="{c['rule']}" stroke-opacity=".14"/></pattern></defs>
     <rect width="{width}" height="{height}" fill="url(#grid)"/>
     <path d="M0 1H{width}" stroke="{c['accent']}" stroke-width="3"/>
-    <rect x="{px-10}" y="{py-10}" width="{pw+20}" height="{ph+20}" rx="16" fill="#FFFFFF" stroke="{c['rule']}"/>
+    <rect x="{px-7}" y="{py-7}" width="{pw+14}" height="{ph+14}" rx="12" fill="#FFFFFF" stroke="{c['rule']}"/>
     <image x="{px}" y="{py}" width="{pw}" height="{ph}" clip-path="url(#portrait)" href="data:image/jpeg;base64,{portrait}"/>'''
-    x=32 if compact else 52
-    content+=text(x,37 if compact else 44,'SMRI29 / ENGINEERING · RESEARCH · LEADERSHIP',11 if compact else 12,c['accent'],MONO,'letter-spacing="1.1"')
-    if compact:
-        content+=text(x-2,110,'Shah Mohammad',46,c['ink'],extra='font-weight="700" letter-spacing="-1.5"')
-        content+=text(x-2,168,'Rizvi',46,c['ink'],extra='font-weight="700" letter-spacing="-1.5"')
-    else:
-        content+=text(x-2,119,'Shah Mohammad Rizvi',54,c['ink'],extra='font-weight="700" letter-spacing="-1.8"')
-    start=236 if compact else 180
+    x=28 if compact else 42
+    content+=text(x,21 if compact else 29,'SMRI29 / ENGINEERING · RESEARCH · LEADERSHIP',9 if compact else 11,c['accent'],MONO,'letter-spacing=".8"')
+    content+=text(x-1,62 if compact else 86,'Shah Mohammad Rizvi',31 if compact else 47,c['ink'],extra='font-weight="700" letter-spacing="-1"')
+    start=101 if compact else 127
     for i,(label,color) in enumerate([('Software Engineer',c['ink']),('Applied AI Researcher',c['muted']),('Founder at CollabCircle',c['accent'])]):
-        content+=f'<circle cx="{x+3}" cy="{start+i*39-8}" r="3" fill="{color}"/>'
-        content+=text(x+18,start+i*39,label,24,color,extra='font-weight="600"' if i==0 else '')
-    content+=text(x+18,start+110,'CEO & Lead Architect · CollabCircle',18 if compact else 19,c['muted'])
+        content+=text(x,start+i*(23 if compact else 27),label,18 if compact else 23,color,extra='font-weight="600"' if i==0 else '')
+    content+=text(x,174 if compact else 211,'CEO & Lead Architect · CollabCircle',15 if compact else 18,c['muted'])
     if compact:
-        content+=text(x,423,'Turning complex challenges',26,c['ink'],extra='font-weight="600"')
-        content+=text(x,459,'into dependable software.',26,c['ink'],extra='font-weight="600"')
-    else:
-        content+=text(x,366,TAGLINE,25,c['ink'],extra='font-weight="600"')
-        content+=text(914,345,'RESEARCH / ENGINEERING',12,c['accent'],MONO,'letter-spacing=".7"')
-        content+=text(914,367,'CYBERSECURITY',12,c['accent'],MONO,'letter-spacing=".7"')
-    line_y=500 if compact else 399
-    content+=f'<path d="M{x} {line_y}H{width-x}" stroke="{c["rule"]}"/>'
-    content+=text(x,543 if compact else 429,'DHAKA, BANGLADESH',12,c['accent'],MONO,'letter-spacing="1.5"')
+        content+=text(x,214,'Turning complex challenges into',19,c['ink'],extra='font-weight="600"')
+        content+=text(x,239,'dependable software.',19,c['ink'],extra='font-weight="600"')
+    else:content+=text(x,254,TAGLINE,23,c['ink'],extra='font-weight="600"')
+    content+=text(x,266 if compact else 284,'DHAKA, BANGLADESH',9 if compact else 10,c['accent'],MONO,'letter-spacing="1.1"')
     return shell(width,height,theme,'Shah Mohammad Rizvi — Software Engineer, Applied AI Researcher, Founder at CollabCircle',TAGLINE+' Founder, CEO and Lead Architect of CollabCircle.',content)
 
 
 def render_connect(compact, theme):
-    c=THEMES[theme];width,height=(640,230) if compact else (1200,195)
-    x=32 if compact else 46
-    content=text(x,37,'LET\'S BUILD SOMETHING THAT MATTERS.',12,c['accent'],MONO,'letter-spacing="1.1"')
-    content+=text(x,98 if compact else 100,'Have a challenge in mind?',34 if compact else 40,c['ink'],extra='font-weight="700" letter-spacing="-.8"')
-    content+=text(x,151 if compact else 149,'smri29.ml@gmail.com',26 if compact else 27,c['accent'])
-    if compact:content+=text(x,194,'Software · Applied AI · Research · Security',18,c['muted'])
+    c=THEMES[theme];width,height=(640,110) if compact else (1200,96)
+    x=28 if compact else 36
+    content=text(x,42 if compact else 59,'Have a challenge in mind?',26 if compact else 31,c['ink'],extra='font-weight="700" letter-spacing="-.6"')
+    content+=text(x if compact else 760,81 if compact else 58,'smri29.ml@gmail.com',22 if compact else 24,c['accent'])
     return shell(width,height,theme,'Contact Shah Mohammad Rizvi: smri29.ml@gmail.com','Email address: smri29.ml@gmail.com. Discuss software, applied AI, research, and cybersecurity.',content)
 
 
 def render_approach(compact, theme):
-    c=THEMES[theme];cols=2 if compact else 4
-    width,height=(640,1630) if compact else (1200,1010)
-    margin=28 if compact else 38;gap=26 if compact else 30
+    c=THEMES[theme];cols=2 if compact else 3
+    width,height=(640,490) if compact else (1200,400)
+    margin=24 if compact else 32;gap=22 if compact else 24
     node_w=(width-2*margin-gap*(cols-1))/cols
-    node_h=158 if compact else 156;row_pitch=196 if compact else 205
-    top=113 if compact else 123
-    content=f'<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="{c["accent"]}"/></marker></defs>'
-    content+=text(margin,40,'FROM REQUIREMENTS TO CONTINUOUS SUPPORT',12 if compact else 14,c['accent'],MONO,'letter-spacing="1"')
-    content+=text(margin,81,'A continuous delivery & learning cycle',24 if compact else 32,c['ink'],extra='font-weight="700"')
+    node_h=106 if compact else 108;row_pitch=126 if compact else 136;top=74 if compact else 78
+    phases=[('Discover',('Business requirements','Research'),'01–02'),
+            ('Align & plan',('Discussions · Analysis','Architecture'),'03–05'),
+            ('Prototype & build',('Prototyping','Development'),'06–07'),
+            ('Validate & release',('Testing & evaluation','Deployment'),'08–09'),
+            ('Learn & improve',('Feedback · Updates','Monitoring'),'10–12'),
+            ('Sustain',('Documentation','Support'),'13–14')]
+    content=f'<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="{c["accent"]}"/></marker></defs>'
+    content+=text(margin,25,'14 STAGES / 6 CONNECTED PHASES',10 if compact else 12,c['accent'],MONO,'letter-spacing=".8"')
+    content+=text(margin,53,'From business goals to ongoing support',22 if compact else 28,c['ink'],extra='font-weight="700"')
     positions=[]
-    for i in range(len(WORKFLOW)):
+    for i in range(len(phases)):
         row=i//cols;col=i%cols
         if row%2:col=cols-1-col
         positions.append((margin+col*(node_w+gap),top+row*row_pitch))
@@ -213,28 +205,20 @@ def render_approach(compact, theme):
         nx,ny=positions[i+1]
         if ny==y:
             forward=nx>x
-            x1=x+node_w+3 if forward else x-3;x2=nx-5 if forward else nx+node_w+5
+            x1=x+node_w+2 if forward else x-2;x2=nx-4 if forward else nx+node_w+4
             path=f'M{x1} {y+node_h/2}H{x2}'
-        else:path=f'M{x+node_w/2} {y+node_h+4}V{ny-6}'
-        content+=f'<path d="{path}" stroke="{c["accent"]}" stroke-width="1.8" marker-end="url(#arrow)"/>'
-    for i,((name,title,captions,_,output),(x,y)) in enumerate(zip(WORKFLOW,positions)):
-        content+=f'<rect x="{x}" y="{y}" width="{node_w}" height="{node_h}" rx="13" fill="{c["panel"]}" stroke="{c["rule"]}"/>'
-        content+=text(x+17,y+27,f'{i+1:02d}',15,c['accent'],MONO,'letter-spacing="1"')
-        for j,line in enumerate(title):content+=text(x+17,y+61+j*29,line,26 if compact else 25,c['ink'],extra='font-weight="700"')
-        for j,line in enumerate(captions):content+=text(x+17,y+121+j*23,line,19,c['muted'])
-    lx,ly=positions[-1]
-    fx,fy=positions[0]
-    loop_y=height-115 if compact else height-109
-    content+=f'<path d="M{lx+node_w/2} {ly+node_h+4}V{loop_y}H{14 if compact else 18}V{top-19}H{fx+node_w/2}V{fy-6}" stroke="{c["accent"]}" stroke-opacity=".45" stroke-width="1.5" stroke-dasharray="5 6" marker-end="url(#arrow)"/>'
-    footer=height-79
-    content+=f'<path d="M{margin} {footer-24}H{width-margin}" stroke="{c["rule"]}"/>'
-    content+=text(margin,footer,'FEEDBACK + MONITORING → NEXT ITERATION',12 if compact else 14,c['accent'],MONO,'letter-spacing=".5"')
-    content+=text(margin,footer+31,'Security, quality, documentation & communication throughout.',16 if compact else 20,c['muted'])
-    if not compact:
-        # The final row leaves room for a visible loop annotation instead of empty cells.
-        content+=text(67,top+3*row_pitch+68,'Learn. Refine. Repeat.',25,c['accent'],extra='font-weight="700"')
-        content+=text(67,top+3*row_pitch+106,'Return to requirements when needs change.',17,c['muted'])
-    return shell(width,height,theme,'How I work — a 14-stage delivery and improvement cycle',' → '.join(s[0] for s in WORKFLOW)+'. Testing, security, documentation, and communication are continuous.',content)
+        else:path=f'M{x+node_w/2} {y+node_h+3}V{ny-4}'
+        content+=f'<path d="{path}" stroke="{c["accent"]}" stroke-width="1.5" marker-end="url(#arrow)"/>'
+    for (title,captions,numbers),(x,y) in zip(phases,positions):
+        content+=f'<rect x="{x}" y="{y}" width="{node_w}" height="{node_h}" rx="11" fill="{c["panel"]}" stroke="{c["rule"]}"/>'
+        content+=text(x+15,y+18,numbers,10,c['accent'],MONO)
+        content+=text(x+15,y+46,title,22 if compact else 25,c['ink'],extra='font-weight="700"')
+        for j,line in enumerate(captions):content+=text(x+15,y+72+j*21,line,17 if compact else 19,c['muted'])
+    lx,ly=positions[-1];fx,fy=positions[0]
+    loop_y=height-45
+    content+=f'<path d="M{lx+node_w/2} {ly+node_h+2}V{loop_y}H12V{top-13}H{fx+node_w/2}V{fy-4}" stroke="{c["accent"]}" stroke-opacity=".4" stroke-width="1.3" stroke-dasharray="4 5" marker-end="url(#arrow)"/>'
+    content+=text(margin,height-14,'Continuous feedback · Security · Quality · Documentation',12 if compact else 16,c['muted'])
+    return shell(width,height,theme,'How I work — 14 stages grouped into six phases',' → '.join(s[0] for s in WORKFLOW)+'. All fourteen stages are detailed in the README. Testing, security, documentation, and communication are continuous.',content)
 
 
 def render_button(key, theme):
@@ -242,14 +226,13 @@ def render_button(key, theme):
     fill=c['accent'] if primary else c['panel']
     ink=('#062A30' if theme=='dark' else '#FFFFFF') if primary else c['ink']
     rule=c['accent'] if primary else c['rule']
-    content=f'<rect x=".75" y=".75" width="{width-1.5}" height="38.5" rx="10" fill="{fill}" stroke="{rule}" stroke-width="1.5"/>'
-    content+=text(14,25,label,13 if key.startswith('nav-') else 14,ink,extra='font-weight="600"')
-    # Links retain normal anchor semantics; this is only their visible button face.
-    if key=='top':path=f'M{width-24} 26V14M{width-29} 19L{width-24} 14L{width-19} 19'
-    elif key.startswith('nav-'):path=f'M{width-26} 16L{width-21} 21L{width-26} 26'
-    else:path=f'M{width-28} 25L{width-18} 15M{width-28} 15H{width-18}V25'
-    content+=f'<path d="{path}" stroke="{ink}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>'
-    return f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="40" viewBox="0 0 {width} 40" fill="none" role="img" aria-labelledby="title"><title id="title">{escape(label)}</title>{content}</svg>\n'
+    content=f'<rect x=".75" y=".75" width="{width-1.5}" height="30.5" rx="8" fill="{fill}" stroke="{rule}" stroke-width="1.5"/>'
+    content+=text(12,21,label,12 if key.startswith('nav-') else 13,ink,extra='font-weight="600"')
+    if key=='top':path=f'M{width-22} 22V10M{width-27} 15L{width-22} 10L{width-17} 15'
+    elif key.startswith('nav-'):path=f'M{width-23} 11L{width-18} 16L{width-23} 21'
+    else:path=f'M{width-24} 20L{width-16} 12M{width-24} 12H{width-16}V20'
+    content+=f'<path d="{path}" stroke="{ink}" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>'
+    return f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="32" viewBox="0 0 {width} 32" fill="none" role="img" aria-labelledby="title"><title id="title">{escape(label)}</title>{content}</svg>\n'
 
 
 def outputs():

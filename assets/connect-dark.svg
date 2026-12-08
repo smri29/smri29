@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="195" viewBox="0 0 1200 195" fill="none" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" fill="none" role="img" aria-labelledby="title desc">
   <title id="title">Contact Shah Mohammad Rizvi: smri29.ml@gmail.com</title>
   <desc id="desc">Email address: smri29.ml@gmail.com. Discuss software, applied AI, research, and cybersecurity.</desc>
-  <defs><clipPath id="frame"><rect x=".5" y=".5" width="1199" height="194" rx="18"/></clipPath></defs>
-  <g clip-path="url(#frame)"><rect width="1200" height="195" fill="#0B1423"/><text x="46" y="37" fill="#56DED2" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1.1">LET&#x27;S BUILD SOMETHING THAT MATTERS.</text><text x="46" y="100" fill="#F1F7FF" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="40" font-weight="700" letter-spacing="-.8">Have a challenge in mind?</text><text x="46" y="149" fill="#56DED2" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="27" >smri29.ml@gmail.com</text></g>
-  <rect x=".5" y=".5" width="1199" height="194" rx="18" stroke="#2C4560"/>
+  <defs><clipPath id="frame"><rect x=".5" y=".5" width="1199" height="95" rx="18"/></clipPath></defs>
+  <g clip-path="url(#frame)"><rect width="1200" height="96" fill="#0B1423"/><text x="36" y="59" fill="#F1F7FF" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="31" font-weight="700" letter-spacing="-.6">Have a challenge in mind?</text><text x="760" y="58" fill="#56DED2" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="24" >smri29.ml@gmail.com</text></g>
+  <rect x=".5" y=".5" width="1199" height="95" rx="18" stroke="#2C4560"/>
 </svg>

@@ -21,6 +21,7 @@ The previous `generate-project-covers.py` command remains an alias.
 - `THEMES` controls shared colors. Each project also has its own accent pair.
 - `PROJECTS` and `illustration` define project covers and conceptual interfaces.
 - `WORKFLOW` defines the 14 workflow stages, captions, practices, and deliverables.
+  `render_approach` groups those stages into six phases for a shorter overview.
   Keep the detailed text in the root README aligned when changing stages.
 - `BUTTONS` defines labels, widths, and primary/secondary button faces. Actual URLs
   and descriptive link text live in the README. Buttons have theme variants but
@@ -29,6 +30,11 @@ The previous `generate-project-covers.py` command remains an alias.
 - `assets/rizvi.jpeg` is the permanent portrait source. The generator embeds its
   original bytes in each banner, with no image processing or external SVG images.
 - Project illustrations explain concepts; they are not screenshots or results.
+
+The README uses fluid image widths and compact full-width records for contacts,
+papers, and secondary projects. GitHub controls the outer profile column; keep
+the graphics' aspect ratios short instead of trying to override its page CSS.
+All contact addresses remain plain, copyable text without invisible separators.
 
 The reference CV folder and the original portrait in the repository root are not
 required for generation or display. Keep `assets/rizvi.jpeg`.

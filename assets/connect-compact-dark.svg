@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="230" viewBox="0 0 640 230" fill="none" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="110" viewBox="0 0 640 110" fill="none" role="img" aria-labelledby="title desc">
   <title id="title">Contact Shah Mohammad Rizvi: smri29.ml@gmail.com</title>
   <desc id="desc">Email address: smri29.ml@gmail.com. Discuss software, applied AI, research, and cybersecurity.</desc>
-  <defs><clipPath id="frame"><rect x=".5" y=".5" width="639" height="229" rx="18"/></clipPath></defs>
-  <g clip-path="url(#frame)"><rect width="640" height="230" fill="#0B1423"/><text x="32" y="37" fill="#56DED2" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1.1">LET&#x27;S BUILD SOMETHING THAT MATTERS.</text><text x="32" y="98" fill="#F1F7FF" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="34" font-weight="700" letter-spacing="-.8">Have a challenge in mind?</text><text x="32" y="151" fill="#56DED2" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="26" >smri29.ml@gmail.com</text><text x="32" y="194" fill="#B1C5D9" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="18" >Software · Applied AI · Research · Security</text></g>
-  <rect x=".5" y=".5" width="639" height="229" rx="18" stroke="#2C4560"/>
+  <defs><clipPath id="frame"><rect x=".5" y=".5" width="639" height="109" rx="18"/></clipPath></defs>
+  <g clip-path="url(#frame)"><rect width="640" height="110" fill="#0B1423"/><text x="28" y="42" fill="#F1F7FF" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="26" font-weight="700" letter-spacing="-.6">Have a challenge in mind?</text><text x="28" y="81" fill="#56DED2" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="22" >smri29.ml@gmail.com</text></g>
+  <rect x=".5" y=".5" width="639" height="109" rx="18" stroke="#2C4560"/>
 </svg>
