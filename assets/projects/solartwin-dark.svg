@@ -1,18 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" fill="none" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none" role="img" aria-labelledby="title desc">
   <title id="title">SolarTwin AI — spatio-temporal forecasting</title>
-  <desc id="desc">Learning across solar microgrids. Conceptual project illustration.</desc>
-  <defs><clipPath id="frame"><rect x=".5" y=".5" width="1199" height="229" rx="16"/></clipPath></defs>
-  <g clip-path="url(#frame)">
-    <rect width="1200" height="230" fill="#101B25"/>
-    <path d="M812 0H1200V230H812Z" fill="#172733"/><path d="M812 26V204" stroke="#35434C"/><text x="44" y="39" fill="#DCC292" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1.6">02 / SELECTED WORK</text><text x="42" y="112" fill="#F0EEE8" font-family="Georgia, 'DejaVu Serif', serif" font-size="54" letter-spacing="-.8">SolarTwin AI</text><text x="44" y="154" fill="#B1BDC6" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="20" >Learning across solar microgrids</text><text x="44" y="201" fill="#DCC292" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1">SPATIO-TEMPORAL FORECASTING</text><g color="#DCC292" transform="translate(828 40)">
-      <g stroke="currentColor" stroke-width="2" fill="none">
-        <circle cx="64" cy="49" r="18"/>
-        <path d="M64 17V9M64 89V81M32 49H24M104 49H96M41 26L35 20M93 78L87 72M41 72L35 78M93 20L87 26"/>
-        <path d="M113 120H299M113 120V24" opacity=".3"/>
-        <path d="M120 100C139 100 139 58 158 58S177 93 196 78S215 32 234 46S253 75 272 42S291 30 300 22"/>
-        <path d="M120 111C146 111 146 82 172 82S198 99 224 68S266 80 300 52" opacity=".4" stroke-dasharray="5 6"/>
-        <path d="M29 117L37 95H88L96 117ZM37 106H88M54 95L51 117M71 95L74 117"/>
-      </g></g><path d="M1141 27H1165V51M1165 27L1141 51" stroke="#DCC292" stroke-width="1.5"/>
-  </g>
-  <rect x=".5" y=".5" width="1199" height="229" rx="16" stroke="#35434C"/>
+  <desc id="desc">Forecasting across solar microgrids. Conceptual interface illustration; not an application screenshot.</desc>
+  <defs><clipPath id="frame"><rect x=".5" y=".5" width="1199" height="299" rx="18"/></clipPath></defs>
+  <g clip-path="url(#frame)"><rect width="1200" height="300" fill="#0B1423"/><circle cx="1100" cy="290" r="230" fill="#FCD48A" fill-opacity=".05"/><path d="M1 26V274" stroke="#FCD48A" stroke-width="3"/><text x="46" y="54" fill="#FCD48A" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1.3">SPATIO-TEMPORAL FORECASTING</text><text x="44" y="124" fill="#F1F7FF" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="53" font-weight="700" letter-spacing="-1.4">SolarTwin AI</text><text x="46" y="170" fill="#B1C5D9" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="23" >Forecasting across solar microgrids.</text><path d="M46 228H100" stroke="#FCD48A" stroke-width="2"/><g transform="translate(716 45)"><rect width="440" height="210" rx="16" fill="#13243A" stroke="#2C4560"/><path d="M0 32H440" stroke="#2C4560"/><circle cx="17" cy="16" r="3" fill="#FCD48A" fill-opacity=".65"/><circle cx="29" cy="16" r="3" fill="#FCD48A" fill-opacity=".65"/><circle cx="41" cy="16" r="3" fill="#FCD48A" fill-opacity=".65"/><text x="65" y="21" fill="#B1C5D9" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="12" >Forecast workspace</text><circle cx="60" cy="75" r="17" stroke="#FCD48A" stroke-width="2"/><path d="M84.0 75.0L91.0 75.0" stroke="#FCD48A" stroke-width="2"/><path d="M77.0 92.0L81.9 96.9" stroke="#FCD48A" stroke-width="2"/><path d="M60.0 99.0L60.0 106.0" stroke="#FCD48A" stroke-width="2"/><path d="M43.0 92.0L38.1 96.9" stroke="#FCD48A" stroke-width="2"/><path d="M36.0 75.0L29.0 75.0" stroke="#FCD48A" stroke-width="2"/><path d="M43.0 58.0L38.1 53.1" stroke="#FCD48A" stroke-width="2"/><path d="M60.0 51.0L60.0 44.0" stroke="#FCD48A" stroke-width="2"/><path d="M77.0 58.0L81.9 53.1" stroke="#FCD48A" stroke-width="2"/><path d="M25 174L37 134H100L111 174ZM31 154H106M57 134L52 174M80 134L85 174" stroke="#FCD48A" stroke-width="2"/><path d="M143 182H418M143 182V55M143 143H418M143 104H418M143 65H418" stroke="#2C4560"/><path d="M151 164C177 164 169 113 195 113S216 151 239 126S259 78 283 92S306 128 328 93S350 113 370 78S396 86 414 54" stroke="#FCD48A" stroke-width="3"/><path d="M151 175C198 175 196 149 234 149S270 124 306 135S365 110 414 108" stroke="#FCD48A" stroke-opacity=".4" stroke-dasharray="5 6" stroke-width="2"/></g></g>
+  <rect x=".5" y=".5" width="1199" height="299" rx="18" stroke="#2C4560"/>
 </svg>

@@ -1,20 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" fill="none" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none" role="img" aria-labelledby="title desc">
   <title id="title">Orbit — document intelligence</title>
-  <desc id="desc">From documents to grounded answers. Conceptual project illustration.</desc>
-  <defs><clipPath id="frame"><rect x=".5" y=".5" width="1199" height="229" rx="16"/></clipPath></defs>
-  <g clip-path="url(#frame)">
-    <rect width="1200" height="230" fill="#F7F5F0"/>
-    <path d="M812 0H1200V230H812Z" fill="#EFEBE3"/><path d="M812 26V204" stroke="#D8D1C4"/><text x="44" y="39" fill="#7A6035" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1.6">01 / SELECTED WORK</text><text x="42" y="112" fill="#182B3A" font-family="Georgia, 'DejaVu Serif', serif" font-size="54" letter-spacing="-.8">Orbit</text><text x="44" y="154" fill="#52616B" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="20" >From documents to grounded answers</text><text x="44" y="201" fill="#7A6035" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1">DOCUMENT INTELLIGENCE</text><g color="#7A6035" transform="translate(828 40)">
-      <g stroke="currentColor" stroke-width="2" fill="none">
-        <rect x="17" y="45" width="58" height="78" rx="7" opacity=".35"/>
-        <rect x="27" y="35" width="58" height="78" rx="7"/>
-        <path d="M40 53H71M40 66H71M40 79H60M94 76H124M117 70L124 76L117 82"/>
-        <rect x="138" y="49" width="51" height="51" rx="10"/>
-        <path d="M150 62H177M150 75H177M150 88H166M199 76H229M222 70L229 76L222 82"/>
-        <path d="M241 43H302V99H264L252 111V99H241Z" stroke-linejoin="round"/>
-        <path d="M252 59H290M252 72H280M252 85H287"/>
-        <circle cx="163" cy="76" r="42" stroke-dasharray="2 7" opacity=".25"/>
-      </g></g><path d="M1141 27H1165V51M1165 27L1141 51" stroke="#7A6035" stroke-width="1.5"/>
-  </g>
-  <rect x=".5" y=".5" width="1199" height="229" rx="16" stroke="#D8D1C4"/>
+  <desc id="desc">Find the answer. Keep the context. Conceptual interface illustration; not an application screenshot.</desc>
+  <defs><clipPath id="frame"><rect x=".5" y=".5" width="1199" height="299" rx="18"/></clipPath></defs>
+  <g clip-path="url(#frame)"><rect width="1200" height="300" fill="#F3F7FB"/><circle cx="1100" cy="290" r="230" fill="#066F7B" fill-opacity=".05"/><path d="M1 26V274" stroke="#066F7B" stroke-width="3"/><text x="46" y="54" fill="#066F7B" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1.3">DOCUMENT INTELLIGENCE</text><text x="44" y="124" fill="#102B40" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="53" font-weight="700" letter-spacing="-1.4">Orbit</text><text x="46" y="170" fill="#486174" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="23" >Find the answer. Keep the context.</text><path d="M46 228H100" stroke="#066F7B" stroke-width="2"/><g transform="translate(716 45)"><rect width="440" height="210" rx="16" fill="#FFFFFF" stroke="#CDDBE6"/><path d="M0 32H440" stroke="#CDDBE6"/><circle cx="17" cy="16" r="3" fill="#066F7B" fill-opacity=".65"/><circle cx="29" cy="16" r="3" fill="#066F7B" fill-opacity=".65"/><circle cx="41" cy="16" r="3" fill="#066F7B" fill-opacity=".65"/><text x="65" y="21" fill="#486174" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="12" >Retrieval workspace</text><rect x="18" y="47" width="107" height="142" rx="10" fill="#E4EFF5"/><rect x="30" y="66" width="18" height="23" rx="3" stroke="#066F7B"/><path d="M57 72H108M57 81H94" stroke="#486174"/><rect x="30" y="103" width="18" height="23" rx="3" stroke="#066F7B"/><path d="M57 109H108M57 118H94" stroke="#486174"/><rect x="30" y="140" width="18" height="23" rx="3" stroke="#066F7B"/><path d="M57 146H108M57 155H94" stroke="#486174"/><path d="M139 115H180M172 107L180 115L172 123" stroke="#066F7B" stroke-width="2"/><rect x="196" y="54" width="224" height="51" rx="12" fill="#066F7B" fill-opacity=".13"/><text x="211" y="84" fill="#066F7B" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="18" >Ask your documents</text><path d="M198 127H401M198 145H380M198 163H397" stroke="#486174" stroke-opacity=".65" stroke-width="3"/><rect x="198" y="179" width="76" height="13" rx="6.5" fill="#066F7B" fill-opacity=".3"/></g></g>
+  <rect x=".5" y=".5" width="1199" height="299" rx="18" stroke="#CDDBE6"/>
 </svg>

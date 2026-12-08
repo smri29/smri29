@@ -1,102 +1,67 @@
 #!/usr/bin/env python3
-"""Generate all profile artwork using Python's standard library.
+"""Generate local profile artwork and link buttons with Python's standard library.
 
-Run normally to regenerate or use --check to verify assets without writing.
-Illustrations are conceptual, not app screenshots or measured results. The portrait
-is embedded byte-for-byte from assets/rizvi.jpeg; no image processing is applied.
+Use --check to verify outputs without writing. Project visuals are conceptual,
+not screenshots or benchmark results. Portrait bytes are embedded unchanged.
 """
-
 import argparse
 import base64
+import math
 from html import escape
 from pathlib import Path
 
-
 ROOT = Path(__file__).resolve().parents[1]
-PROJECTS = (
-    ("orbit", "Orbit", "DOCUMENT INTELLIGENCE", "From documents to grounded answers"),
-    ("solartwin", "SolarTwin AI", "SPATIO-TEMPORAL FORECASTING", "Learning across solar microgrids"),
-    ("lensguard", "LENSGuard", "APPLIED SECURITY RESEARCH", "Known attacks. Unseen anomalies."),
-    ("devkitcircle", "DevKitCircle", "TOOLS FOR DEVELOPERS", "Everyday utilities, in your browser"),
-    ("shieldcircle", "ShieldCircle", "WEB SECURITY INSPECTION", "Inspect. Understand. Strengthen."),
-    ("auctionpulse", "AuctionPulse", "REAL-TIME SOFTWARE", "Keeping every bid in sync"),
-)
-
-DRAWINGS = {
-    "orbit": '''
-      <g stroke="currentColor" stroke-width="2" fill="none">
-        <rect x="17" y="45" width="58" height="78" rx="7" opacity=".35"/>
-        <rect x="27" y="35" width="58" height="78" rx="7"/>
-        <path d="M40 53H71M40 66H71M40 79H60M94 76H124M117 70L124 76L117 82"/>
-        <rect x="138" y="49" width="51" height="51" rx="10"/>
-        <path d="M150 62H177M150 75H177M150 88H166M199 76H229M222 70L229 76L222 82"/>
-        <path d="M241 43H302V99H264L252 111V99H241Z" stroke-linejoin="round"/>
-        <path d="M252 59H290M252 72H280M252 85H287"/>
-        <circle cx="163" cy="76" r="42" stroke-dasharray="2 7" opacity=".25"/>
-      </g>''',
-    "solartwin": '''
-      <g stroke="currentColor" stroke-width="2" fill="none">
-        <circle cx="64" cy="49" r="18"/>
-        <path d="M64 17V9M64 89V81M32 49H24M104 49H96M41 26L35 20M93 78L87 72M41 72L35 78M93 20L87 26"/>
-        <path d="M113 120H299M113 120V24" opacity=".3"/>
-        <path d="M120 100C139 100 139 58 158 58S177 93 196 78S215 32 234 46S253 75 272 42S291 30 300 22"/>
-        <path d="M120 111C146 111 146 82 172 82S198 99 224 68S266 80 300 52" opacity=".4" stroke-dasharray="5 6"/>
-        <path d="M29 117L37 95H88L96 117ZM37 106H88M54 95L51 117M71 95L74 117"/>
-      </g>''',
-    "lensguard": '''
-      <g stroke="currentColor" stroke-width="2" fill="none">
-        <path d="M164 17L218 38V75C218 104 196 123 164 139C132 123 110 104 110 75V38Z"/>
-        <path d="M164 35L201 49V76C201 95 187 110 164 123C141 110 127 95 127 76V49Z" opacity=".3"/>
-        <path d="M142 76L157 91L184 61" stroke-width="3"/>
-        <path d="M18 47H63L80 64H109M18 109H63L80 92H109M219 77H291"/>
-        <circle cx="18" cy="47" r="5"/><circle cx="18" cy="109" r="5"/><circle cx="296" cy="77" r="5"/>
-        <path d="M36 33H63M36 123H63" opacity=".3"/>
-      </g>''',
-    "devkitcircle": '''
-      <g stroke="currentColor" stroke-width="2" fill="none">
-        <rect x="39" y="18" width="244" height="124" rx="12"/>
-        <path d="M39 43H283" opacity=".4"/>
-        <circle cx="54" cy="31" r="2"/><circle cx="66" cy="31" r="2"/><circle cx="78" cy="31" r="2"/>
-        <rect x="55" y="58" width="62" height="64" rx="7" opacity=".4"/>
-        <rect x="130" y="58" width="62" height="64" rx="7" opacity=".4"/>
-        <rect x="205" y="58" width="62" height="64" rx="7" opacity=".4"/>
-        <path d="M79 77L67 90L79 103M93 77L105 90L93 103M141 79L151 89L141 99M157 100H176M219 84H253M219 97H253M231 75L226 107M245 75L240 107"/>
-      </g>''',
-    "shieldcircle": '''
-      <g stroke="currentColor" stroke-width="2" fill="none">
-        <rect x="29" y="18" width="205" height="124" rx="12"/>
-        <path d="M29 43H234M47 66H142M47 87H126M47 108H111" opacity=".5"/>
-        <circle cx="44" cy="31" r="2"/><circle cx="56" cy="31" r="2"/><circle cx="68" cy="31" r="2"/>
-        <path d="M234 57L276 73V102C276 121 260 136 234 149C208 136 192 121 192 102V73Z" fill="#101D30"/>
-        <path d="M216 102L229 115L252 87" stroke-width="3"/>
-        <path d="M154 62L158 66L166 58M138 83L142 87L150 79M123 104L127 108L135 100"/>
-      </g>''',
-    "auctionpulse": '''
-      <g stroke="currentColor" stroke-width="2" fill="none">
-        <circle cx="164" cy="78" r="58" opacity=".15"/>
-        <circle cx="164" cy="78" r="42" opacity=".35"/>
-        <path d="M14 78H75L88 57L104 106L122 62L135 78H194L211 45L230 113L245 78H308"/>
-        <circle cx="164" cy="78" r="7" fill="#101D30"/>
-        <path d="M57 29H109M219 134H273M57 29V42M273 134V121" opacity=".4"/>
-        <circle cx="14" cy="78" r="4"/><circle cx="308" cy="78" r="4"/>
-      </g>''',
-}
-
-
-THEMES = {
-    'light': dict(bg='#F7F5F0', panel='#EFEBE3', ink='#182B3A', muted='#52616B',
-                  rule='#D8D1C4', gold='#7A6035', portrait='#FFFFFF'),
-    'dark': dict(bg='#101B25', panel='#172733', ink='#F0EEE8', muted='#B1BDC6',
-                 rule='#35434C', gold='#DCC292', portrait='#FFFFFF'),
-}
-SERIF = "Georgia, 'DejaVu Serif', serif"
 SANS = "Arial, 'DejaVu Sans', sans-serif"
 MONO = "Consolas, 'DejaVu Sans Mono', monospace"
+TAGLINE = 'Turning complex challenges into dependable software.'
+THEMES = {
+    'light': dict(bg='#F3F7FB', panel='#FFFFFF', ink='#102B40', muted='#486174',
+                  rule='#CDDBE6', accent='#066F7B', soft='#E4EFF5'),
+    'dark': dict(bg='#0B1423', panel='#13243A', ink='#F1F7FF', muted='#B1C5D9',
+                 rule='#2C4560', accent='#56DED2', soft='#1B304A'),
+}
+PROJECTS = (
+    ('orbit', 'Orbit', 'DOCUMENT INTELLIGENCE', 'Find the answer. Keep the context.', '#066F7B', '#67E8F9'),
+    ('solartwin', 'SolarTwin AI', 'SPATIO-TEMPORAL FORECASTING', 'Forecasting across solar microgrids.', '#8A5A13', '#FCD48A'),
+    ('lensguard', 'LENSGuard', 'NETWORK INTRUSION DETECTION', 'Two detection paths. One security view.', '#14734F', '#86EFAC'),
+    ('devkitcircle', 'DevKitCircle', 'BROWSER-BASED DEVELOPER TOOLS', 'Less tool switching. More building.', '#6D4AB0', '#C4B5FD'),
+    ('shieldcircle', 'ShieldCircle', 'WEB SECURITY INSPECTION', 'From security signals to clear guidance.', '#A43A55', '#FDA4AF'),
+    ('auctionpulse', 'AuctionPulse', 'REAL-TIME MARKETPLACE', 'Every bid, connected in real time.', '#245EB5', '#93C5FD'),
+)
+# Name, two-line diagram title, diagram captions, detailed practice, output.
+WORKFLOW = (
+    ('Business requirements', ('Understand', 'the business'), ('Goals, users, scope', 'Success criteria'), 'Understand business goals, stakeholders, users, constraints, scope, and measurable success criteria.', 'An agreed problem statement and requirements brief.'),
+    ('Research', ('Research',), ('Domain & prior work', 'Existing solutions'), 'Study the domain, prior research, existing products, available data, and suitable technologies.', 'Evidence, references, and candidate approaches.'),
+    ('Discussions & alignment', ('Discuss', '& align'), ('Stakeholder input', 'Trade-offs & priorities'), 'Discuss assumptions, trade-offs, priorities, and expectations with stakeholders and collaborators.', 'Shared priorities and documented decisions.'),
+    ('Analysis & scoping', ('Analyze', '& scope'), ('Feasibility & risks', 'Dependencies & data'), 'Analyze feasibility, risks, dependencies, data quality, acceptance criteria, and delivery scope.', 'A scoped backlog and risk assessment.'),
+    ('Architecture & planning', ('Architect', '& plan'), ('System & data design', 'Security & roadmap'), 'Design architecture, interfaces, data flows, access controls, delivery milestones, and the test strategy.', 'An architecture plan and delivery roadmap.'),
+    ('Prototyping & validation', ('Prototype', '& validate'), ('Wireframes & PoCs', 'Early user validation'), 'Use wireframes, proof-of-concept implementations, and experiments to validate high-risk assumptions early.', 'A validated direction before full implementation.'),
+    ('Development & integration', ('Develop', '& integrate'), ('Code, APIs & models', 'Reviews & integration'), 'Implement software, APIs, models, and integrations in reviewable increments with version control and code review.', 'Working increments with reviewed code.'),
+    ('Testing & evaluation', ('Test', '& evaluate'), ('Quality & security', 'Performance & baselines'), 'Run suitable unit, integration, E2E, security, and performance checks; evaluate ML against appropriate baselines.', 'Evidence against acceptance criteria and known limitations.'),
+    ('Deployment & release', ('Deploy', '& release'), ('CI/CD & rollout', 'Rollback readiness'), 'Prepare environments, configuration, CI/CD, smoke checks, staged rollout, and rollback procedures.', 'A released system with a recovery path.'),
+    ('Feedback & learning', ('Collect', 'feedback'), ('Users & stakeholders', 'Observe real usage'), 'Gather feedback from users and stakeholders and compare observed behavior with the original goals.', 'Validated issues, insights, and improvement opportunities.'),
+    ('Updates & iteration', ('Update', '& improve'), ('Prioritize refinements', 'Regression checks'), 'Prioritize improvements, fix defects, refine features or models, and run regression checks before further releases.', 'Incremental improvements tied to evidence.'),
+    ('Monitoring & observability', ('Monitor', '& observe'), ('Metrics, logs & alerts', 'Reliability & security'), 'Observe service health, logs, performance, security signals, and model behavior where applicable.', 'Operational visibility and actionable alerts.'),
+    ('Documentation & handover', ('Document', '& hand over'), ('Decisions & runbooks', 'Knowledge transfer'), 'Maintain technical decisions, API references, runbooks, deployment notes, and knowledge transfer throughout delivery.', 'Usable documentation and a supported handover.'),
+    ('Support & maintenance', ('Support', '& maintain'), ('Incident response', 'Care & continuity'), 'Triage issues, communicate with users, maintain dependencies, address incidents, and feed operational learning into the next cycle.', 'Ongoing support and a continuously improving system.'),
+)
+BUTTONS = {
+    'portfolio': ('Portfolio', 140, False), 'linkedin': ('LinkedIn', 140, False),
+    'email': ('Email', 140, True), 'ieee': ('IEEE Xplore', 140, False),
+    'github': ('GitHub', 140, False), 'kaggle': ('Kaggle', 140, False),
+    'live': ('Live Demo', 140, True), 'source': ('GitHub Code', 140, False),
+    'paper': ('Read Paper', 140, False), 'platform': ('CollabCircle', 140, True),
+    'facebook': ('Facebook', 140, False), 'instagram': ('Instagram', 140, False),
+    'youtube': ('YouTube', 140, False), 'top': ('Back to top', 140, False),
+    'nav-experience': ('Experience', 122, False), 'nav-projects': ('Projects', 122, False),
+    'nav-research': ('Research', 122, False), 'nav-approach': ('How I work', 122, False),
+    'nav-toolkit': ('Toolkit', 122, False), 'nav-connect': ('Contact', 122, False),
+    'nav-collabcircle': ('CollabCircle', 122, False),
+}
 
 
 def text(x, y, value, size, color, family=SANS, extra=''):
-    return (f'<text x="{x}" y="{y}" fill="{color}" font-family="{family}" '
-            f'font-size="{size}" {extra}>{escape(value)}</text>')
+    return f'<text x="{x}" y="{y}" fill="{color}" font-family="{family}" font-size="{size}" {extra}>{escape(value)}</text>'
 
 
 def shell(width, height, theme, title, description, content):
@@ -104,138 +69,211 @@ def shell(width, height, theme, title, description, content):
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" fill="none" role="img" aria-labelledby="title desc">
   <title id="title">{escape(title)}</title>
   <desc id="desc">{escape(description)}</desc>
-  <defs><clipPath id="frame"><rect x=".5" y=".5" width="{width-1}" height="{height-1}" rx="16"/></clipPath></defs>
-  <g clip-path="url(#frame)">
-    <rect width="{width}" height="{height}" fill="{c['bg']}"/>
-    {content}
-  </g>
-  <rect x=".5" y=".5" width="{width-1}" height="{height-1}" rx="16" stroke="{c['rule']}"/>
+  <defs><clipPath id="frame"><rect x=".5" y=".5" width="{width-1}" height="{height-1}" rx="18"/></clipPath></defs>
+  <g clip-path="url(#frame)"><rect width="{width}" height="{height}" fill="{c['bg']}"/>{content}</g>
+  <rect x=".5" y=".5" width="{width-1}" height="{height-1}" rx="18" stroke="{c['rule']}"/>
 </svg>
 '''
 
 
+def illustration(slug, c, a):
+    # Each illustration is a distinct conceptual interface, with no invented metrics.
+    body = ''
+    if slug == 'orbit':
+        body += f'<rect x="18" y="47" width="107" height="142" rx="10" fill="{c["soft"]}"/>'
+        for y in (66, 103, 140):
+            body += f'<rect x="30" y="{y}" width="18" height="23" rx="3" stroke="{a}"/><path d="M57 {y+6}H108M57 {y+15}H94" stroke="{c["muted"]}"/>'
+        body += f'<path d="M139 115H180M172 107L180 115L172 123" stroke="{a}" stroke-width="2"/>'
+        body += f'<rect x="196" y="54" width="224" height="51" rx="12" fill="{a}" fill-opacity=".13"/>'
+        body += text(211, 84, 'Ask your documents', 18, a)
+        body += f'<path d="M198 127H401M198 145H380M198 163H397" stroke="{c["muted"]}" stroke-opacity=".65" stroke-width="3"/>'
+        body += f'<rect x="198" y="179" width="76" height="13" rx="6.5" fill="{a}" fill-opacity=".3"/>'
+    elif slug == 'solartwin':
+        body += f'<circle cx="60" cy="75" r="17" stroke="{a}" stroke-width="2"/>'
+        for i in range(8):
+            angle=i*math.pi/4
+            x1,y1=60+24*math.cos(angle),75+24*math.sin(angle)
+            x2,y2=60+31*math.cos(angle),75+31*math.sin(angle)
+            body += f'<path d="M{x1:.1f} {y1:.1f}L{x2:.1f} {y2:.1f}" stroke="{a}" stroke-width="2"/>'
+        body += f'<path d="M25 174L37 134H100L111 174ZM31 154H106M57 134L52 174M80 134L85 174" stroke="{a}" stroke-width="2"/>'
+        body += f'<path d="M143 182H418M143 182V55M143 143H418M143 104H418M143 65H418" stroke="{c["rule"]}"/>'
+        body += f'<path d="M151 164C177 164 169 113 195 113S216 151 239 126S259 78 283 92S306 128 328 93S350 113 370 78S396 86 414 54" stroke="{a}" stroke-width="3"/>'
+        body += f'<path d="M151 175C198 175 196 149 234 149S270 124 306 135S365 110 414 108" stroke="{a}" stroke-opacity=".4" stroke-dasharray="5 6" stroke-width="2"/>'
+    elif slug == 'lensguard':
+        for y,label in [(53,'CNN / known attacks'),(128,'VAE / anomalies')]:
+            body += f'<rect x="20" y="{y}" width="206" height="53" rx="12" fill="{a}" fill-opacity=".1" stroke="{a}" stroke-opacity=".45"/>'
+            body += text(35,y+32,label,18,a)
+        body += f'<path d="M237 80H264V117H291M237 155H264V117" stroke="{a}" stroke-width="2"/>'
+        body += f'<path d="M348 53L402 75V117C402 147 380 168 348 187C316 168 294 147 294 117V75Z" fill="{a}" fill-opacity=".08" stroke="{a}" stroke-width="2"/>'
+        body += f'<path d="M324 117L341 134L373 98" stroke="{a}" stroke-width="3"/>'
+    elif slug == 'devkitcircle':
+        for i,label in enumerate(('{ }','Aa','>_','#','01','/ /')):
+            x=22+(i%3)*139;y=49+(i//3)*77
+            body += f'<rect x="{x}" y="{y}" width="117" height="61" rx="11" fill="{a}" fill-opacity=".08" stroke="{c["rule"]}"/>'
+            body += text(x+58.5,y+39,label,26,a,MONO,'text-anchor="middle"')
+    elif slug == 'shieldcircle':
+        for y,label in [(59,'Inspect'),(106,'Evidence'),(153,'Guidance')]:
+            body += f'<rect x="22" y="{y}" width="285" height="34" rx="8" fill="{c["soft"]}"/>'
+            body += text(37,y+23,label,18,c['ink'])
+            body += f'<path d="M267 {y+16}L274 {y+23}L289 {y+9}" stroke="{a}" stroke-width="2"/>'
+        body += f'<circle cx="362" cy="111" r="35" stroke="{a}" stroke-width="2"/><path d="M386 137L411 164" stroke="{a}" stroke-width="4"/>'
+        body += f'<path d="M347 111L358 122L378 101" stroke="{a}" stroke-width="3"/>'
+    else:
+        body += text(22,68,'Live bidding',20,c['ink'],extra='font-weight="700"')
+        body += f'<circle cx="394" cy="61" r="5" fill="{a}"/>'
+        body += f'<path d="M23 109H83L96 88L110 131L126 98L139 109H210L226 80L244 138L259 109H418" stroke="{a}" stroke-width="2.5"/>'
+        for i,w in enumerate((150,118,176)):
+            y=153+i*15
+            body += f'<circle cx="30" cy="{y}" r="5" fill="{a}" fill-opacity=".7"/><rect x="47" y="{y-3}" width="{w}" height="6" rx="3" fill="{a}" fill-opacity=".25"/>'
+    title = {'orbit':'Retrieval workspace','solartwin':'Forecast workspace','lensguard':'Detection pipeline','devkitcircle':'Developer workspace','shieldcircle':'Inspection workspace','auctionpulse':'Live auction workspace'}[slug]
+    frame=f'<rect width="440" height="210" rx="16" fill="{c["panel"]}" stroke="{c["rule"]}"/><path d="M0 32H440" stroke="{c["rule"]}"/>'
+    for x in (17,29,41):frame+=f'<circle cx="{x}" cy="16" r="3" fill="{a}" fill-opacity=".65"/>'
+    frame+=text(65,21,title,12,c['muted'],MONO)
+    return frame+body
+
+
 def render_project(project, index, compact, theme):
-    slug, name, category, description = project
-    c = THEMES[theme]
-    width, height = (640, 250) if compact else (1200, 230)
-    x = 30 if compact else 44
-    art = 'translate(438 102) scale(.61)' if compact else 'translate(828 40)'
-    # A shared ink palette makes the six illustrations feel like one collection.
-    drawing = DRAWINGS[slug].replace('#101D30', c['panel'])
-    panel = (f'<path d="M812 0H1200V230H812Z" fill="{c["panel"]}"/>'
-             f'<path d="M812 26V204" stroke="{c["rule"]}"/>') if not compact else ''
-    content = panel
-    content += text(x, 39, f'{index:02d} / SELECTED WORK', 13, c['gold'], MONO, 'letter-spacing="1.6"')
-    content += text(x-2, 112, name, 44 if compact else 54, c['ink'], SERIF, 'letter-spacing="-.8"')
-    content += text(x, 153 if compact else 154, description, 20, c['muted'])
-    content += text(x, 218 if compact else 201, category, 12 if compact else 13, c['gold'], MONO, 'letter-spacing="1"')
-    content += f'<g color="{c["gold"]}" transform="{art}">{drawing}</g>'
+    slug,name,category,description,light,dark=project
+    c=THEMES[theme];a=dark if theme=='dark' else light
+    width,height=(640,375) if compact else (1200,300)
+    x=30 if compact else 46
+    content=f'<circle cx="{width-100}" cy="{height-10}" r="230" fill="{a}" fill-opacity=".05"/>'
+    content+=f'<path d="M1 26V{height-26}" stroke="{a}" stroke-width="3"/>'
+    content+=text(x,39 if compact else 54,category,12 if compact else 13,a,MONO,'letter-spacing="1.3"')
+    content+=text(x-2,99 if compact else 124,name,43 if compact else 53,c['ink'],extra='font-weight="700" letter-spacing="-1.4"')
+    content+=text(x,140 if compact else 170,description,20 if compact else 23,c['muted'])
     if not compact:
-        content += f'<path d="M1141 27H1165V51M1165 27L1141 51" stroke="{c["gold"]}" stroke-width="1.5"/>'
-    return shell(width, height, theme, f'{name} — {category.lower()}',
-                 f'{description}. Conceptual project illustration.', content)
+        content+=f'<path d="M{x} 228H{x+54}" stroke="{a}" stroke-width="2"/>'
+    transform='translate(89 168) scale(1.05 .88)' if compact else 'translate(716 45)'
+    content+=f'<g transform="{transform}">{illustration(slug,c,a)}</g>'
+    return shell(width,height,theme,f'{name} — {category.lower()}',f'{description} Conceptual interface illustration; not an application screenshot.',content)
 
 
 def render_banner(compact, theme):
-    c = THEMES[theme]
-    width, height = (640, 480) if compact else (1200, 430)
-    x = 32 if compact else 54
-    portrait = base64.b64encode((ROOT / 'assets/rizvi.jpeg').read_bytes()).decode('ascii')
-    px, py, pw, ph = (456, 68, 132, 167) if compact else (932, 69, 180, 227)
-    content = f'''<defs><clipPath id="portrait"><rect x="{px}" y="{py}" width="{pw}" height="{ph}" rx="8"/></clipPath></defs>
-    <path d="M0 1H{width}" stroke="{c['gold']}" stroke-width="3"/>
-    <rect x="{px-10}" y="{py-10}" width="{pw+20}" height="{ph+20}" rx="13" fill="{c['portrait']}" stroke="{c['rule']}"/>
-    <image x="{px}" y="{py}" width="{pw}" height="{ph}" clip-path="url(#portrait)" href="data:image/jpeg;base64,{portrait}"/>
-    '''
-    if not compact:
-        content += f'<path d="M816 44V386" stroke="{c["rule"]}"/>'
-        content += f'<path d="M858 354H1148M858 366H1080" stroke="{c["rule"]}"/>'
-        content += text(868, 332, 'RESEARCH / ENGINEERING', 13, c['gold'], MONO, 'letter-spacing="1.3"')
-    content += text(x, 43 if compact else 49, 'SMRI29 / SOFTWARE + APPLIED AI', 12 if compact else 13, c['gold'], MONO, 'letter-spacing="1.5"')
-    content += text(x-3, 136 if compact else 145, 'Shah Mohammad', 46 if compact else 65, c['ink'], SERIF, 'letter-spacing="-1.8"')
-    content += text(x-3, 225 if compact else 233, 'Rizvi.', 83 if compact else 94, c['ink'], SERIF, 'letter-spacing="-2"')
+    c=THEMES[theme];width,height=(640,580) if compact else (1200,450)
+    portrait=base64.b64encode((ROOT/'assets/rizvi.jpeg').read_bytes()).decode('ascii')
+    px,py,pw,ph=(456,61,132,167) if compact else (935,80,178,225)
+    content=f'''<defs><clipPath id="portrait"><rect x="{px}" y="{py}" width="{pw}" height="{ph}" rx="10"/></clipPath>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="{c['rule']}" stroke-opacity=".19"/></pattern></defs>
+    <rect width="{width}" height="{height}" fill="url(#grid)"/>
+    <path d="M0 1H{width}" stroke="{c['accent']}" stroke-width="3"/>
+    <rect x="{px-10}" y="{py-10}" width="{pw+20}" height="{ph+20}" rx="16" fill="#FFFFFF" stroke="{c['rule']}"/>
+    <image x="{px}" y="{py}" width="{pw}" height="{ph}" clip-path="url(#portrait)" href="data:image/jpeg;base64,{portrait}"/>'''
+    x=32 if compact else 52
+    content+=text(x,37 if compact else 44,'SMRI29 / ENGINEERING · RESEARCH · LEADERSHIP',11 if compact else 12,c['accent'],MONO,'letter-spacing="1.1"')
     if compact:
-        content += text(x, 283, 'Software Engineer', 24, c['muted'])
-        content += text(x, 316, 'Applied AI Researcher', 24, c['muted'])
-        content += text(x, 374, 'Research, shaped into software.', 24, c['ink'], SERIF)
+        content+=text(x-2,110,'Shah Mohammad',46,c['ink'],extra='font-weight="700" letter-spacing="-1.5"')
+        content+=text(x-2,168,'Rizvi',46,c['ink'],extra='font-weight="700" letter-spacing="-1.5"')
     else:
-        content += text(x, 282, 'Software Engineer · Applied AI Researcher', 24, c['muted'])
-        content += text(x, 339, 'Research, shaped into software.', 30, c['ink'], SERIF)
-    line_y = 408 if compact else 371
-    content += f'<path d="M{x} {line_y}H{width-x}" stroke="{c["rule"]}"/>'
-    content += text(x, 446 if compact else 402, 'DHAKA, BANGLADESH', 13, c['gold'], MONO, 'letter-spacing="1.6"')
-    if not compact:
-        content += text(888, 402, 'BUILD WITH INTENTION.', 12, c['muted'], MONO, 'letter-spacing="1.2"')
-    return shell(width, height, theme, 'Shah Mohammad Rizvi — Software Engineer and Applied AI Researcher',
-                 'Research, shaped into software. Portrait of Shah Mohammad Rizvi, based in Dhaka, Bangladesh.', content)
+        content+=text(x-2,119,'Shah Mohammad Rizvi',54,c['ink'],extra='font-weight="700" letter-spacing="-1.8"')
+    start=236 if compact else 180
+    for i,(label,color) in enumerate([('Software Engineer',c['ink']),('Applied AI Researcher',c['muted']),('Founder at CollabCircle',c['accent'])]):
+        content+=f'<circle cx="{x+3}" cy="{start+i*39-8}" r="3" fill="{color}"/>'
+        content+=text(x+18,start+i*39,label,24,color,extra='font-weight="600"' if i==0 else '')
+    content+=text(x+18,start+110,'CEO & Lead Architect · CollabCircle',18 if compact else 19,c['muted'])
+    if compact:
+        content+=text(x,423,'Turning complex challenges',26,c['ink'],extra='font-weight="600"')
+        content+=text(x,459,'into dependable software.',26,c['ink'],extra='font-weight="600"')
+    else:
+        content+=text(x,366,TAGLINE,25,c['ink'],extra='font-weight="600"')
+        content+=text(914,345,'RESEARCH / ENGINEERING',12,c['accent'],MONO,'letter-spacing=".7"')
+        content+=text(914,367,'CYBERSECURITY',12,c['accent'],MONO,'letter-spacing=".7"')
+    line_y=500 if compact else 399
+    content+=f'<path d="M{x} {line_y}H{width-x}" stroke="{c["rule"]}"/>'
+    content+=text(x,543 if compact else 429,'DHAKA, BANGLADESH',12,c['accent'],MONO,'letter-spacing="1.5"')
+    return shell(width,height,theme,'Shah Mohammad Rizvi — Software Engineer, Applied AI Researcher, Founder at CollabCircle',TAGLINE+' Founder, CEO and Lead Architect of CollabCircle.',content)
 
 
 def render_connect(compact, theme):
-    c = THEMES[theme]
-    width, height = (640, 240) if compact else (1200, 200)
-    x = 32 if compact else 44
-    content = text(x, 38, 'A CONVERSATION CAN BE A START.', 12, c['gold'], MONO, 'letter-spacing="1.3"')
-    content += text(x-2, 99 if compact else 100, "Let's build" if compact else "Let's build something useful.", 40 if compact else 43, c['ink'], SERIF)
-    if compact:
-        content += text(x-2, 145, 'something useful.', 40, c['ink'], SERIF)
-        content += text(x, 201, 'Projects, research, and useful ideas.', 21, c['muted'])
-    else:
-        content += text(x, 147, 'Projects, research, and useful ideas. I would love to hear yours.', 21, c['muted'])
-    cx, cy = (554, 114) if compact else (1105, 103)
-    content += f'<circle cx="{cx}" cy="{cy}" r="28" stroke="{c["rule"]}"/>'
-    content += f'<path d="M{cx-10} {cy+10}L{cx+10} {cy-10}M{cx-10} {cy-10}H{cx+10}V{cy+10}" stroke="{c["gold"]}" stroke-width="1.7"/>'
-    return shell(width, height, theme, "Let's build something useful.",
-                 'Email Shah Mohammad Rizvi to discuss projects, research, and useful ideas.', content)
+    c=THEMES[theme];width,height=(640,230) if compact else (1200,195)
+    x=32 if compact else 46
+    content=text(x,37,'LET\'S BUILD SOMETHING THAT MATTERS.',12,c['accent'],MONO,'letter-spacing="1.1"')
+    content+=text(x,98 if compact else 100,'Have a challenge in mind?',34 if compact else 40,c['ink'],extra='font-weight="700" letter-spacing="-.8"')
+    content+=text(x,151 if compact else 149,'smri29.ml@gmail.com',26 if compact else 27,c['accent'])
+    if compact:content+=text(x,194,'Software · Applied AI · Research · Security',18,c['muted'])
+    return shell(width,height,theme,'Contact Shah Mohammad Rizvi: smri29.ml@gmail.com','Email address: smri29.ml@gmail.com. Discuss software, applied AI, research, and cybersecurity.',content)
 
 
 def render_approach(compact, theme):
-    c = THEMES[theme]
-    width, height = (640, 370) if compact else (1200, 210)
-    steps = [('Frame', 'Problem & constraints'), ('Build', 'Data, models & systems'),
-             ('Evaluate', 'Baselines & error analysis'), ('Deliver', 'Test, deploy & improve')]
-    content = ''
-    for i, (name, caption) in enumerate(steps):
-        x = 32 + (i % 2) * 304 if compact else 36 + i * 295
-        y = 37 + (i // 2) * 176 if compact else 39
-        content += text(x, y, f'0{i+1}', 13, c['gold'], MONO, 'letter-spacing="2"')
-        content += text(x-1, y+53, name, 34, c['ink'], SERIF)
-        content += text(x, y+86, caption, 17 if compact else 18, c['muted'])
-        content += f'<path d="M{x} {y+112}H{x+48}" stroke="{c["gold"]}" stroke-width="1.5"/>'
-        if i < 3 and not compact:
-            content += f'<path d="M{x+260} 47V164" stroke="{c["rule"]}"/>'
-    return shell(width, height, theme, 'Frame. Build. Evaluate. Deliver.',
-                 'Start with the problem and constraints, build the system, evaluate against baselines, then test, deploy, and improve.', content)
+    c=THEMES[theme];cols=2 if compact else 4
+    width,height=(640,1630) if compact else (1200,1010)
+    margin=28 if compact else 38;gap=26 if compact else 30
+    node_w=(width-2*margin-gap*(cols-1))/cols
+    node_h=158 if compact else 156;row_pitch=196 if compact else 205
+    top=113 if compact else 123
+    content=f'<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="{c["accent"]}"/></marker></defs>'
+    content+=text(margin,40,'FROM REQUIREMENTS TO CONTINUOUS SUPPORT',12 if compact else 14,c['accent'],MONO,'letter-spacing="1"')
+    content+=text(margin,81,'A continuous delivery & learning cycle',24 if compact else 32,c['ink'],extra='font-weight="700"')
+    positions=[]
+    for i in range(len(WORKFLOW)):
+        row=i//cols;col=i%cols
+        if row%2:col=cols-1-col
+        positions.append((margin+col*(node_w+gap),top+row*row_pitch))
+    for i,(x,y) in enumerate(positions[:-1]):
+        nx,ny=positions[i+1]
+        if ny==y:
+            forward=nx>x
+            x1=x+node_w+3 if forward else x-3;x2=nx-5 if forward else nx+node_w+5
+            path=f'M{x1} {y+node_h/2}H{x2}'
+        else:path=f'M{x+node_w/2} {y+node_h+4}V{ny-6}'
+        content+=f'<path d="{path}" stroke="{c["accent"]}" stroke-width="1.8" marker-end="url(#arrow)"/>'
+    for i,((name,title,captions,_,output),(x,y)) in enumerate(zip(WORKFLOW,positions)):
+        content+=f'<rect x="{x}" y="{y}" width="{node_w}" height="{node_h}" rx="13" fill="{c["panel"]}" stroke="{c["rule"]}"/>'
+        content+=text(x+17,y+27,f'{i+1:02d}',15,c['accent'],MONO,'letter-spacing="1"')
+        for j,line in enumerate(title):content+=text(x+17,y+61+j*29,line,26 if compact else 25,c['ink'],extra='font-weight="700"')
+        for j,line in enumerate(captions):content+=text(x+17,y+121+j*23,line,19,c['muted'])
+    lx,ly=positions[-1]
+    fx,fy=positions[0]
+    loop_y=height-115 if compact else height-109
+    content+=f'<path d="M{lx+node_w/2} {ly+node_h+4}V{loop_y}H{14 if compact else 18}V{top-19}H{fx+node_w/2}V{fy-6}" stroke="{c["accent"]}" stroke-opacity=".45" stroke-width="1.5" stroke-dasharray="5 6" marker-end="url(#arrow)"/>'
+    footer=height-79
+    content+=f'<path d="M{margin} {footer-24}H{width-margin}" stroke="{c["rule"]}"/>'
+    content+=text(margin,footer,'FEEDBACK + MONITORING → NEXT ITERATION',12 if compact else 14,c['accent'],MONO,'letter-spacing=".5"')
+    content+=text(margin,footer+31,'Security, quality, documentation & communication throughout.',16 if compact else 20,c['muted'])
+    if not compact:
+        # The final row leaves room for a visible loop annotation instead of empty cells.
+        content+=text(67,top+3*row_pitch+68,'Learn. Refine. Repeat.',25,c['accent'],extra='font-weight="700"')
+        content+=text(67,top+3*row_pitch+106,'Return to requirements when needs change.',17,c['muted'])
+    return shell(width,height,theme,'How I work — a 14-stage delivery and improvement cycle',' → '.join(s[0] for s in WORKFLOW)+'. Testing, security, documentation, and communication are continuous.',content)
+
+
+def render_button(key, theme):
+    label,width,primary=BUTTONS[key];c=THEMES[theme]
+    fill=c['accent'] if primary else c['panel']
+    ink=('#062A30' if theme=='dark' else '#FFFFFF') if primary else c['ink']
+    rule=c['accent'] if primary else c['rule']
+    content=f'<rect x=".75" y=".75" width="{width-1.5}" height="38.5" rx="10" fill="{fill}" stroke="{rule}" stroke-width="1.5"/>'
+    content+=text(14,25,label,13 if key.startswith('nav-') else 14,ink,extra='font-weight="600"')
+    # Links retain normal anchor semantics; this is only their visible button face.
+    if key=='top':path=f'M{width-24} 26V14M{width-29} 19L{width-24} 14L{width-19} 19'
+    elif key.startswith('nav-'):path=f'M{width-26} 16L{width-21} 21L{width-26} 26'
+    else:path=f'M{width-28} 25L{width-18} 15M{width-28} 15H{width-18}V25'
+    content+=f'<path d="{path}" stroke="{ink}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>'
+    return f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="40" viewBox="0 0 {width} 40" fill="none" role="img" aria-labelledby="title"><title id="title">{escape(label)}</title>{content}</svg>\n'
 
 
 def outputs():
     for theme in THEMES:
-        for compact in (False, True):
-            suffix = ('-compact' if compact else '') + ('-dark' if theme == 'dark' else '')
-            for index, project in enumerate(PROJECTS, 1):
-                yield f'assets/projects/{project[0]}{suffix}.svg', render_project(project, index, compact, theme)
-            for name, render in [('banner', render_banner), ('connect', render_connect), ('approach', render_approach)]:
-                yield f'assets/{name}{suffix}.svg', render(compact, theme)
+        dark='-dark' if theme=='dark' else ''
+        for key in BUTTONS:yield f'assets/buttons/{key}{dark}.svg',render_button(key,theme)
+        for compact in (False,True):
+            suffix=('-compact' if compact else '')+dark
+            for index,project in enumerate(PROJECTS,1):yield f'assets/projects/{project[0]}{suffix}.svg',render_project(project,index,compact,theme)
+            for name,render in [('banner',render_banner),('connect',render_connect),('approach',render_approach)]:yield f'assets/{name}{suffix}.svg',render(compact,theme)
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--check', action='store_true', help='Verify all generated assets without writing')
-    args = parser.parse_args()
-    stale = []
-    count = 0
-    for filename, content in outputs():
-        count += 1
-        path = ROOT / filename
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--check',action='store_true',help='Verify generated assets without writing')
+    args=parser.parse_args();stale=[];count=0
+    for filename,content in outputs():
+        count+=1;path=ROOT/filename
         if args.check:
-            if not path.exists() or path.read_text(encoding='utf-8') != content:
-                stale.append(filename)
+            if not path.exists() or path.read_text(encoding='utf-8')!=content:stale.append(filename)
         else:
-            path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_text(content, encoding='utf-8', newline='\n')
-    if stale:
-        parser.exit(1, 'Regenerate stale assets:\n' + '\n'.join(stale) + '\n')
-    print(f'{count} profile assets ' + ('verified.' if args.check else 'generated.'))
+            path.parent.mkdir(parents=True,exist_ok=True);path.write_text(content,encoding='utf-8',newline='\n')
+    if stale:parser.exit(1,'Regenerate stale assets:\n'+'\n'.join(stale)+'\n')
+    print(f'{count} profile assets '+('verified.' if args.check else 'generated.'))
 
 
-if __name__ == '__main__':
-    main()
+if __name__=='__main__':main()

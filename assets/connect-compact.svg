@@ -1,10 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="240" viewBox="0 0 640 240" fill="none" role="img" aria-labelledby="title desc">
-  <title id="title">Let&#x27;s build something useful.</title>
-  <desc id="desc">Email Shah Mohammad Rizvi to discuss projects, research, and useful ideas.</desc>
-  <defs><clipPath id="frame"><rect x=".5" y=".5" width="639" height="239" rx="16"/></clipPath></defs>
-  <g clip-path="url(#frame)">
-    <rect width="640" height="240" fill="#F7F5F0"/>
-    <text x="32" y="38" fill="#7A6035" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1.3">A CONVERSATION CAN BE A START.</text><text x="30" y="99" fill="#182B3A" font-family="Georgia, 'DejaVu Serif', serif" font-size="40" >Let&#x27;s build</text><text x="30" y="145" fill="#182B3A" font-family="Georgia, 'DejaVu Serif', serif" font-size="40" >something useful.</text><text x="32" y="201" fill="#52616B" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="21" >Projects, research, and useful ideas.</text><circle cx="554" cy="114" r="28" stroke="#D8D1C4"/><path d="M544 124L564 104M544 104H564V124" stroke="#7A6035" stroke-width="1.7"/>
-  </g>
-  <rect x=".5" y=".5" width="639" height="239" rx="16" stroke="#D8D1C4"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="230" viewBox="0 0 640 230" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Contact Shah Mohammad Rizvi: smri29.ml@gmail.com</title>
+  <desc id="desc">Email address: smri29.ml@gmail.com. Discuss software, applied AI, research, and cybersecurity.</desc>
+  <defs><clipPath id="frame"><rect x=".5" y=".5" width="639" height="229" rx="18"/></clipPath></defs>
+  <g clip-path="url(#frame)"><rect width="640" height="230" fill="#F3F7FB"/><text x="32" y="37" fill="#066F7B" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1.1">LET&#x27;S BUILD SOMETHING THAT MATTERS.</text><text x="32" y="98" fill="#102B40" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="34" font-weight="700" letter-spacing="-.8">Have a challenge in mind?</text><text x="32" y="151" fill="#066F7B" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="26" >smri29.ml@gmail.com</text><text x="32" y="194" fill="#486174" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="18" >Software · Applied AI · Research · Security</text></g>
+  <rect x=".5" y=".5" width="639" height="229" rx="18" stroke="#CDDBE6"/>
 </svg>

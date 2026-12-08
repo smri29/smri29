@@ -1,16 +1,16 @@
-# Profile artwork
+# Profile artwork and buttons
 
-All artwork is local, static SVG. GitHub selects light/dark and desktop/compact
-variants through the README's `<picture>` elements. No external image service,
-JavaScript, build pipeline, or credentials are required to display the profile.
+All graphics and button faces are local, static SVG. The root README uses linked
+images for button-style actions, keeping normal link semantics without CSS or
+JavaScript. `<picture>` elements select light/dark variants and compact artwork.
 
-Regenerate all 36 assets with Python 3.10 or newer:
+Generate all 78 assets with Python 3.10 or newer:
 
 ```sh
 python3 scripts/generate-profile-assets.py
 ```
 
-Verify that generated files match their source without changing anything:
+Verify generated files without changing them:
 
 ```sh
 python3 scripts/generate-profile-assets.py --check
@@ -18,13 +18,17 @@ python3 scripts/generate-profile-assets.py --check
 
 The previous `generate-project-covers.py` command remains an alias.
 
-- Edit `THEMES` to change colors across the whole system.
-- Edit `PROJECTS` and `DRAWINGS` to change project cover text and illustrations.
-- Edit `render_banner`, `render_connect`, or `render_approach` for other panels.
+- `THEMES` controls shared colors. Each project also has its own accent pair.
+- `PROJECTS` and `illustration` define project covers and conceptual interfaces.
+- `WORKFLOW` defines the 14 workflow stages, captions, practices, and deliverables.
+  Keep the detailed text in the root README aligned when changing stages.
+- `BUTTONS` defines labels, widths, and primary/secondary button faces. Actual URLs
+  and descriptive link text live in the README. Buttons have theme variants but
+  intentionally retain a fixed, readable size on phones.
+- `render_banner` and `render_connect` define the intro and contact artwork.
 - `assets/rizvi.jpeg` is the permanent portrait source. The generator embeds its
-  original bytes in each banner so there are no external SVG image references.
+  original bytes in each banner, with no image processing or external SVG images.
 - Project illustrations explain concepts; they are not screenshots or results.
-- Visible project details, publication links, and experience live in the root README.
 
 The reference CV folder and the original portrait in the repository root are not
 required for generation or display. Keep `assets/rizvi.jpeg`.
